@@ -183,13 +183,13 @@ details.nt summary{cursor:pointer;color:var(--mut);min-height:32px}
 <script>
 {
 const UI={
- s:{shelf:'书架',both:'对照',zh:'中文',en:'英文',ed:'展开编者注',edc:'收起编者注',notes:'本节注释',zhn:'中文版注释',enn:'英文版注释',noen:'英文版无此段',nozh:'中文版无此段',edb:'注',edx:'收',
+ s:{legal:'中文译文著作权属原译者及出版者；英文文本授权依来源页面所注。本站为非营利个人阅读网站。',legalk:'著作权与授权说明',shelf:'书架',both:'对照',zh:'中文',en:'英文',ed:'展开编者注',edc:'收起编者注',notes:'本节注释',zhn:'中文版注释',enn:'英文版注释',noen:'英文版无此段',nozh:'中文版无此段',edb:'注',edx:'收',
     prev:'上一章',next:'下一章',fsm:'缩小字级',fsp:'放大字级',toc:'目录',close:'关闭',loading:'载入中…',fail:'资料载入失败，请重新整理页面。',nowork:'找不到这部作品。',
     gap:'来源缺漏',remark:'说明',split:(a)=>`中文 ${a}% / 英文 ${Math.round((100-a)*10)/10}%`,splitlbl:'调整中英栏宽（左右键调整，Enter 恢复一半一半）',app:'附录',rows:'组',
     stat:(m)=>`全书共 ${m.rows} 组段落对照，其中 ${m.non} 组非一对一；${m.zo} 段仅见于中文版（多为出处说明），${m.eo} 段仅见于英文版。数据抓取于 ${M.retrieved}。`,
     method:'所有正文由程序从文库原始网页逐字抽出并逐段验证；中文段落按原网页分段。简转繁使用 OpenCC s2tw，只换字形、不改用词。',
     from:'录自',zhsrc:'中文',ensrc:'英文',enlab:'英文版',light:'浅色',dark:'深色',thlbl:'切换浅色／深色',srczh:'中文原文',srcen:'英文原文',srcgo:'在马克思主义文库打开'},
- t:{shelf:'書架',both:'對照',zh:'中文',en:'英文',ed:'展開編者注',edc:'收起編者注',notes:'本節注釋',zhn:'中文版注釋',enn:'英文版注釋',noen:'英文版無此段',nozh:'中文版無此段',edb:'注',edx:'收',
+ t:{legal:'中文譯文著作權屬原譯者及出版者；英文文本授權依來源頁面所注。本站為非營利個人閱讀網站。',legalk:'著作權與授權說明',shelf:'書架',both:'對照',zh:'中文',en:'英文',ed:'展開編者注',edc:'收起編者注',notes:'本節注釋',zhn:'中文版注釋',enn:'英文版注釋',noen:'英文版無此段',nozh:'中文版無此段',edb:'注',edx:'收',
     prev:'上一章',next:'下一章',fsm:'縮小字級',fsp:'放大字級',toc:'目錄',close:'關閉',loading:'載入中…',fail:'資料載入失敗，請重新整理頁面。',nowork:'找不到這部作品。',
     gap:'來源缺漏',remark:'說明',split:(a)=>`中文 ${a}% / 英文 ${Math.round((100-a)*10)/10}%`,splitlbl:'調整中英欄寬（左右鍵調整，Enter 恢復一半一半）',app:'附錄',rows:'組',
     stat:(m)=>`全書共 ${m.rows} 組段落對照，其中 ${m.non} 組非一對一；${m.zo} 段僅見於中文版（多為出處說明），${m.eo} 段僅見於英文版。資料抓取於 ${M.retrieved}。`,
@@ -274,7 +274,8 @@ function footHTML(){
   const l=L(),z=M.sources.zh,e=M.sources.en;
   return `<footer class="foot"><p class="zhf">${l.zhsrc}：${esc(st.sc==='t'?z.labelt:z.label)}。${l.from} <a href="${esc(z.url)}">${esc(z.url.replace(/^https?:\/\//,''))}</a></p>`
    +`<p class="enf">English: ${esc(e.label)} <a href="${esc(e.url)}">${esc(e.url.replace(/^https?:\/\//,''))}</a></p>`
-   +`<p class="zhf">${l.stat(M.stats)}</p><p class="zhf">${l.method}</p></footer>`;
+   +`<p class="zhf">${l.stat(M.stats)}</p><p class="zhf">${l.method}</p>`
+   +`<p class="zhf">${l.legal} <a href="legal.html">${l.legalk}</a> · <span class="enf" lang="en">Copyright of the translations belongs to their translators and publishers; licences as stated on each source page. <a href="legal.html">Copyright and licence notice</a></span></p></footer>`;
 }
 function headerHTML(){
   const t=M.toc[tocIdx(cur)],l=L();

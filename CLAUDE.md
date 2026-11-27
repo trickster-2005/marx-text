@@ -37,6 +37,7 @@ pipeline/
   review.py              列出每組對照的頭尾，供人工核對（--odd 只看非一對一與長度異常的組）
   ends.py                列出每組中英最後一段的結句（找錯開的組最快）
   suspect.py             只列值得讀的組：非一對一、單側、數字完全不重疊的一對一組
+  make_legal.py          產生 site/legal.html（著作權與授權說明，中簡／中繁／英）；各篇授權照來源頁面所注，新增作品時要更新 WORKS 再執行
   show.py                印出指定段落全文：show.py <slug> <節> zh 3-5 en 4,7
   set_anchors.py         用「中:英」對應式寫入一節的人工錨點：set_anchors.py <slug> <節> "3:3 4,5:4 6-12:5" "理由"
                          （先讀過兩邊全文才用；理由寫進 anchor_notes）
@@ -74,6 +75,7 @@ python -m http.server -d site 8000                    # 本機預覽 http://loca
 6. 在 `reports/<slug>.md` 記錄：段落數、非一對一組數、人工錨點與原因、資料缺漏、未收錄文字清單。
    網站上要讓讀者看到的說明寫在 `work.json`：`notices`（來源缺漏，頁首⚠提示＋目錄標記）、`remarks`（中性說明）。
 7. 把 `work.json` 的 `status` 改成 `published`，網站首頁才會列出。
+8. 查來源頁面有無授權說明（Copyleft／Public Domain／Copyright），寫進 `pipeline/make_legal.py` 的 `WORKS` 後執行；有第三方著作權的文字要特別標出。
 
 ## 已完成
 

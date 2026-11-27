@@ -61,10 +61,10 @@ footer p{margin:0 0 8px;max-width:60em}
 const UI={
  s:{h1:'马克思主义文库<br><span>中英段落对照</span>',lede:'把马克思主义文库（marxists.org）上同一部著作的中文版与英文版，逐段左右对照。所有文字由程序从文库原始网页逐字抽出，不增删、不改写；段落对齐经逐组人工核对。',
     light:'☀ 浅色',dark:'☾ 深色',thlbl:'切换浅色／深色',secs:n=>`${n} 节`,rows:n=>`${n} 组对照`,gaps:n=>`${n} 处来源缺漏`,cont:'继续阅读：',start:'开始阅读',empty:'目前没有已发布的作品。',fail:'书目载入失败，请重新整理页面。',
-    foot:'<p>英文文本录自 Marxists Internet Archive（CC BY-SA）；中文译文录自中文马克思主义文库，各篇来源与版本见每部作品页尾。中文译文可能仍受著作权保护，本站仅供个人阅读。</p><p>简转繁使用 OpenCC s2tw，只换字形、不改用词。</p>'},
+    foot:'<p>中文译文录自中文马克思主义文库，著作权属原译者及出版者；英文文本录自 Marxists Internet Archive，各篇授权依来源页面所注（部分为 CC BY-SA 或公有领域）。本站为非营利个人阅读网站，著作权人如有异议，本站将移除相关内容。<a href="legal.html">著作权与授权说明</a></p><p>简转繁使用 OpenCC s2tw，只换字形、不改用词。</p><p lang="en" class="enf">Chinese translations from the Chinese section of the Marxists Internet Archive, copyright of their translators and publishers; English texts from the Marxists Internet Archive, licensed as stated on each source page (some CC BY-SA or public domain). A non-profit site for personal reading; texts are removed on request of their copyright holders. <a href="legal.html">Copyright and licence notice</a></p>'},
  t:{h1:'馬克思主義文庫<br><span>中英段落對照</span>',lede:'把馬克思主義文庫（marxists.org）上同一部著作的中文版與英文版，逐段左右對照。所有文字由程式從文庫原始網頁逐字抽出，不增刪、不改寫；段落對齊經逐組人工核對。',
     light:'☀ 淺色',dark:'☾ 深色',thlbl:'切換淺色／深色',secs:n=>`${n} 節`,rows:n=>`${n} 組對照`,gaps:n=>`${n} 處來源缺漏`,cont:'繼續閱讀：',start:'開始閱讀',empty:'目前沒有已發布的作品。',fail:'書目載入失敗，請重新整理頁面。',
-    foot:'<p>英文文本錄自 Marxists Internet Archive（CC BY-SA）；中文譯文錄自中文馬克思主義文庫，各篇來源與版本見每部作品頁尾。中文譯文可能仍受著作權保護，本站僅供個人閱讀。</p><p>簡轉繁使用 OpenCC s2tw，只換字形、不改用詞。</p>'}};
+    foot:'<p>中文譯文錄自中文馬克思主義文庫，著作權屬原譯者及出版者；英文文本錄自 Marxists Internet Archive，各篇授權依來源頁面所注（部分為 CC BY-SA 或公有領域）。本站為非營利個人閱讀網站，著作權人如有異議，本站將移除相關內容。<a href="legal.html">著作權與授權說明</a></p><p>簡轉繁使用 OpenCC s2tw，只換字形、不改用詞。</p><p lang="en" class="enf">Chinese translations from the Chinese section of the Marxists Internet Archive, copyright of their translators and publishers; English texts from the Marxists Internet Archive, licensed as stated on each source page (some CC BY-SA or public domain). A non-profit site for personal reading; texts are removed on request of their copyright holders. <a href="legal.html">Copyright and licence notice</a></p>'}};
 const $=id=>document.getElementById(id);
 const darkMQ=matchMedia('(prefers-color-scheme: dark)');
 let st={sc:'s',theme:'auto'};try{Object.assign(st,JSON.parse(localStorage.getItem('mp-prefs')||'{}'))}catch(e){}
