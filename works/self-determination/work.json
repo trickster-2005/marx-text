@@ -1,0 +1,140 @@
+{
+  "slug": "self-determination",
+  "status": "published",
+  "adapter": "self_determination",
+  "title": {
+    "zh": "论民族自决权",
+    "en": "The Right of Nations to Self-Determination"
+  },
+  "authors": {
+    "zh": "列宁",
+    "en": "V. I. Lenin"
+  },
+  "year": 1914,
+  "retrieved": "2026-11-27",
+  "sources": {
+    "zh": {
+      "label": "中文马克思主义文库（页末注明：选自《列宁选集》第2卷第507－567页）",
+      "url": "https://www.marxists.org/chinese/lenin/marxist.org-chinese-lenin-191402-05.htm",
+      "encoding": "gb18030",
+      "files": {
+        "zh_191402-05.htm": "https://www.marxists.org/chinese/lenin/marxist.org-chinese-lenin-191402-05.htm"
+      }
+    },
+    "en": {
+      "label": "Lenin Internet Archive: Lenin’s Collected Works, Progress Publishers, 1972, Moscow, Volume 20, pp. 393-454 (translated by Bernard Isaacs and Joe Fineberg; as stated on index.htm)",
+      "url": "https://www.marxists.org/archive/lenin/works/1914/self-det/index.htm",
+      "encoding": "utf-8",
+      "files": {
+        "en_index.htm": "https://www.marxists.org/archive/lenin/works/1914/self-det/index.htm",
+        "en_ch01.htm": "https://www.marxists.org/archive/lenin/works/1914/self-det/ch01.htm",
+        "en_ch02.htm": "https://www.marxists.org/archive/lenin/works/1914/self-det/ch02.htm",
+        "en_ch03.htm": "https://www.marxists.org/archive/lenin/works/1914/self-det/ch03.htm",
+        "en_ch04.htm": "https://www.marxists.org/archive/lenin/works/1914/self-det/ch04.htm",
+        "en_ch05.htm": "https://www.marxists.org/archive/lenin/works/1914/self-det/ch05.htm",
+        "en_ch06.htm": "https://www.marxists.org/archive/lenin/works/1914/self-det/ch06.htm",
+        "en_ch07.htm": "https://www.marxists.org/archive/lenin/works/1914/self-det/ch07.htm",
+        "en_ch08.htm": "https://www.marxists.org/archive/lenin/works/1914/self-det/ch08.htm",
+        "en_ch09.htm": "https://www.marxists.org/archive/lenin/works/1914/self-det/ch09.htm",
+        "en_ch10.htm": "https://www.marxists.org/archive/lenin/works/1914/self-det/ch10.htm"
+      }
+    }
+  },
+  "sections": [
+    {
+      "key": "s1",
+      "zh_title": "1．什么是民族自决？",
+      "en_title": "1. WHAT IS MEANT BY THE SELF-DETERMINATION OF NATIONS?",
+      "en_file": "en_ch01.htm"
+    },
+    {
+      "key": "s2",
+      "zh_title": "2．历史的具体的问题提法",
+      "en_title": "2. THE HISTORICALLY CONCRETE PRESENTATION OF THE QUESTION",
+      "en_file": "en_ch02.htm"
+    },
+    {
+      "key": "s3",
+      "zh_title": "3．俄国民族问题的具体特点和俄国资产阶级的民主改革",
+      "en_title": "3. THE CONCRETE FEATURES OF THE NATIONAL QUESTION IN RUSSIA, AND RUSSIA’S BOURGEOIS-DEMOCRATIC REFORMATION",
+      "en_file": "en_ch03.htm"
+    },
+    {
+      "key": "s4",
+      "zh_title": "4．民族问题上的“实际主义”",
+      "en_title": "4. “PRACTICALITY” IN THE NATIONAL QUESTION",
+      "en_file": "en_ch04.htm"
+    },
+    {
+      "key": "s5",
+      "zh_title": "5．自由资产阶级和社会党机会主义分子对于民族问题的态度",
+      "en_title": "5. THE LIBERAL BOURGEOISIE AND THE SOCIALIST OPPORTUNISTS IN THE NATIONAL QUESTION",
+      "en_file": "en_ch05.htm"
+    },
+    {
+      "key": "s6",
+      "zh_title": "6．挪威从瑞典的分离",
+      "en_title": "6. NORWAY’S SECESSION FROM SWEDEN",
+      "en_file": "en_ch06.htm"
+    },
+    {
+      "key": "s7",
+      "zh_title": "7．1896年伦敦国际代表大会的决议",
+      "en_title": "7. THE RESOLUTION OF THE LONDON INTERNATIONAL CONGRESS, 1896",
+      "en_file": "en_ch07.htm"
+    },
+    {
+      "key": "s8",
+      "zh_title": "8．空想的卡尔·马克思和实际的罗莎·卢森堡",
+      "en_title": "8. THE UTOPIAN KARL MARX AND THE PRACTICAL ROSA LUXEMBURG",
+      "en_file": "en_ch08.htm"
+    },
+    {
+      "key": "s9",
+      "zh_title": "9．1903年的纲领及其取消者",
+      "en_title": "9. THE 1903 PROGRAMME AND ITS LIQUIDATORS",
+      "en_file": "en_ch09.htm"
+    },
+    {
+      "key": "s10",
+      "zh_title": "10．结束语",
+      "en_title": "10. CONCLUSION",
+      "en_file": "en_ch10.htm"
+    }
+  ],
+  "anchors": {
+    "s1": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ]
+    ]
+  },
+  "anchor_notes": {
+    "s1": "中文標題「论民族自决权」與日期行「（1914年2—5月）」對英文頁首的標題；英文頁首作者名 Vladimir Ilyich Lenin 是頁面資訊（meta）。"
+  },
+  "remarks": {
+    "s1": "中文页末注明“选自《列宁选集》第2卷”，英文是《列宁全集》英文版第20卷（1972年）；两页都注明按《启蒙》杂志原文（中文“按杂志原文刊印”，英文 “Published according to the text in the journal”），分段几乎一一对应。列宁自己的脚注，中文用方括号［…］排在正文里（常带“——编者注”的出处说明），英文是页末注；两边的编者注释各由中、英文版编者撰写，内容和编号都不同。"
+  }
+}

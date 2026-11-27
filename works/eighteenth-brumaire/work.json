@@ -1,0 +1,222 @@
+{
+  "slug": "eighteenth-brumaire",
+  "status": "published",
+  "adapter": "eighteenth_brumaire",
+  "title": {
+    "zh": "路易·波拿巴的雾月十八日",
+    "en": "The Eighteenth Brumaire of Louis Bonaparte"
+  },
+  "authors": {
+    "zh": "马克思",
+    "en": "Karl Marx"
+  },
+  "year": 1852,
+  "retrieved": "2026-11-26",
+  "sources": {
+    "zh": {
+      "label": "《马克思恩格斯全集》第八卷（正文）；1869 年第二版序言据第十六卷，恩格斯 1885 年序言据第二十一卷（据中文马克思主义文库各页标注）",
+      "url": "https://www.marxists.org/chinese/marx/1851-1852/index.htm",
+      "encoding": "gb18030",
+      "files": {
+        "zh_index.htm": "https://www.marxists.org/chinese/marx/1851-1852/index.htm",
+        "zh_00a.htm": "https://www.marxists.org/chinese/marx/1851-1852/00a.htm",
+        "zh_00b.htm": "https://www.marxists.org/chinese/marx/1851-1852/00b.htm",
+        "zh_01.htm": "https://www.marxists.org/chinese/marx/1851-1852/01.htm",
+        "zh_02.htm": "https://www.marxists.org/chinese/marx/1851-1852/02.htm",
+        "zh_03.htm": "https://www.marxists.org/chinese/marx/1851-1852/03.htm",
+        "zh_04.htm": "https://www.marxists.org/chinese/marx/1851-1852/04.htm",
+        "zh_05.htm": "https://www.marxists.org/chinese/marx/1851-1852/05.htm",
+        "zh_06.htm": "https://www.marxists.org/chinese/marx/1851-1852/06.htm",
+        "zh_07.htm": "https://www.marxists.org/chinese/marx/1851-1852/07.htm"
+      }
+    },
+    "en": {
+      "label": "Marxists Internet Archive. Chapters 1 & 7 translated by Saul K. Padover from the German edition of 1869; chapters 2-6 based on the third edition (Engels, 1885), translated and published by Progress Publishers, Moscow, 1937. Notes: MECW. Engels' 1885 preface: Marx/Engels Selected Works, Progress Publishers, 1968. CC BY-SA.",
+      "url": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/index.htm",
+      "encoding": "cp1252 (pages declare iso-8859-1)",
+      "files": {
+        "en_index.htm": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/index.htm",
+        "en_preface.htm": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/preface.htm",
+        "en_preface1885.htm": "https://www.marxists.org/archive/marx/works/1885/prefaces/18th-brumaire.htm",
+        "en_ch01.htm": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/ch01.htm",
+        "en_ch02.htm": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/ch02.htm",
+        "en_ch03.htm": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/ch03.htm",
+        "en_ch04.htm": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/ch04.htm",
+        "en_ch05.htm": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/ch05.htm",
+        "en_ch06.htm": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/ch06.htm",
+        "en_ch07.htm": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/ch07.htm",
+        "en_notes.htm": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/notes.htm"
+      }
+    }
+  },
+  "sections": [
+    {
+      "key": "p1869",
+      "zh_file": "zh_00a.htm",
+      "en_file": "en_preface.htm",
+      "zh_title": "序言：马克思，1869年",
+      "en_title": "Preface to the Second Edition (1869)"
+    },
+    {
+      "key": "p1885",
+      "zh_file": "zh_00b.htm",
+      "en_file": "en_preface1885.htm",
+      "zh_title": "序言：恩格斯，1885年",
+      "en_title": "Preface to the Third German Edition (Engels, 1885)"
+    },
+    {
+      "key": "ch1",
+      "zh_file": "zh_01.htm",
+      "en_file": "en_ch01.htm",
+      "en_title": "Chapter I (Feb. 1848 to Dec. 1851)",
+      "zh_title": "一 1848年2月至1851年12月"
+    },
+    {
+      "key": "ch2",
+      "zh_file": "zh_02.htm",
+      "en_file": "en_ch02.htm",
+      "en_title": "Chapter II (Downfall of the Republicans)",
+      "zh_title": "二 共和党的倒台"
+    },
+    {
+      "key": "ch3",
+      "zh_file": "zh_03.htm",
+      "en_file": "en_ch03.htm",
+      "en_title": "Chapter III (Defeat of Petty-bourgeois democracy)",
+      "zh_title": "三 路易·波拿巴的崛起"
+    },
+    {
+      "key": "ch4",
+      "zh_file": "zh_04.htm",
+      "en_file": "en_ch04.htm",
+      "en_title": "Chapter IV (Rise of Louis Bonaparte)",
+      "zh_title": "四 小资产阶级民主派的失败"
+    },
+    {
+      "key": "ch5",
+      "zh_file": "zh_05.htm",
+      "en_file": "en_ch05.htm",
+      "en_title": "Chapter V (National Assembly vs. Bonaparte)",
+      "zh_title": "五 制宪国民议会和波拿巴"
+    },
+    {
+      "key": "ch6",
+      "zh_file": "zh_06.htm",
+      "en_file": "en_ch06.htm",
+      "en_title": "Chapter VI (Victory of Bonaparte)",
+      "zh_title": "六 波拿巴的胜利"
+    },
+    {
+      "key": "ch7",
+      "zh_file": "zh_07.htm",
+      "en_file": "en_ch07.htm",
+      "en_title": "Chapter VII (Summary)",
+      "zh_title": "七 总结"
+    }
+  ],
+  "anchors": {
+    "_comment": "Manually verified alignment anchors [zh paragraph indices, en paragraph indices] per section (0-based). Everything between anchors is aligned automatically. Each was checked by reading both texts.",
+    "ch1": [
+      [
+        [
+          11
+        ],
+        [
+          11
+        ]
+      ],
+      [
+        [
+          12
+        ],
+        [
+          12
+        ]
+      ]
+    ],
+    "ch2": [
+      [
+        [
+          7
+        ],
+        [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      [
+        [
+          8
+        ],
+        [
+          12
+        ]
+      ]
+    ],
+    "ch6": [
+      [
+        [
+          31
+        ],
+        [
+          31,
+          32
+        ]
+      ],
+      [
+        [
+          32
+        ],
+        [
+          33
+        ]
+      ],
+      [
+        [
+          39
+        ],
+        [
+          40,
+          41
+        ]
+      ],
+      [
+        [
+          40
+        ],
+        [
+          42
+        ]
+      ]
+    ]
+  },
+  "recon_notes": [
+    "zh pages: gb2312 (decode as gb18030), paragraphs separated by <br><br> like the Manifesto page; notes [n] are endnotes at the bottom of each page with page refs (——第125页).",
+    "zh ch01 starts with the work's title + author lines before the chapter number 一; treat as heading/meta.",
+    "en: footnote markers in chapters point to a SEPARATE page notes.htm (e.g. notes.htm#n64). Note ids must be resolved across files.",
+    "en Engels 1885 preface lives outside the work folder (works/1885/prefaces/18th-brumaire.htm).",
+    "Not yet checked: en chapter HTML structure, whether en chapter numbering/splits match zh 1:1 (index lists 7 chapters both sides)."
+  ],
+  "anchor_notes": {
+    "ch1": "The verse line Hic Rhodus, hic salta! (zh 11 / en 11) is its own paragraph on both sides; the automatic pass grouped it 2:2 with the following paragraph.",
+    "ch2": "zh 7 quotes the constitution articles inline; en splits the same passage into en 7-11 (the three quoted articles are separate paragraphs). The automatic pass, limited to 1:3 groups, had shifted en 10-11 onto zh 8.",
+    "ch6": "zh 31 ends with the quoted cry (没有终结的恐怖…), which en sets as its own paragraph en 32; zh 39 ends with the lead-in to the speech (…引录如下：), which en sets as en 41. The automatic pass attached both short en paragraphs to the following zh paragraph."
+  },
+  "remarks": {
+    "ch3": "本章中文副标题「路易·波拿巴的崛起」取自中文文库目录页，英文副标题「Defeat of Petty-bourgeois democracy」取自英文文库目录页；两边第三、四章的副标题正好互换。副标题是文库编者所加，正文里没有，此处照录。",
+    "ch4": "本章中文副标题「小资产阶级民主派的失败」取自中文文库目录页，英文副标题「Rise of Louis Bonaparte」取自英文文库目录页；两边第三、四章的副标题正好互换。副标题是文库编者所加，正文里没有，此处照录。",
+    "ch1": "英文第一、七章是 Saul K. Padover 译本，第二至六章是 1937 年 Progress Publishers 译本（据英文文库目录页）。英文第一章页面没有标出 MECW 注释 65、67–78 的注号，这些注释列在本节注释末尾。"
+  },
+  "known_differences": [
+    "Notes are not aligned: zh uses the MEGA/全集 endnotes [n] of each page; en uses MECW notes (separate page notes.htm, ids mecw-nNN) plus a few MIA page footnotes.",
+    "en ch1 page carries no markers for MECW notes 65, 67-78; they are listed at the end of ch1. MECW note 106 likewise has no marker (listed at the end of ch5).",
+    "en ch1: two MIA glossary links ([*], [NOTE]) are kept as inert grey markers; MIA footnote 3 (Hic Rhodus) has no marker of its own and is listed at the end of ch1.",
+    "zh-only: author line under each title, signature and publication-info lines (kind meta).",
+    "en-only: MIA source block of the 1885 preface page (kind meta).",
+    "The ch1 English heading (book title with note [64]) comes from en index.htm, paired with the zh book title [43].",
+    "Chapter subtitles III/IV are swapped between the zh and en archive index pages (editors' labels, not text); both are shown as given, with a remark on ch3/ch4."
+  ]
+}

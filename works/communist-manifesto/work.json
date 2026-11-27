@@ -1,0 +1,61 @@
+{
+  "slug": "communist-manifesto",
+  "status": "published",
+  "adapter": "communist_manifesto",
+  "title": {"zh": "共产党宣言", "en": "Manifesto of the Communist Party"},
+  "authors": {"zh": "马克思 恩格斯", "en": "Karl Marx, Frederick Engels"},
+  "year": 1848,
+  "retrieved": "2026-11-26",
+  "sources": {
+    "zh": {
+      "label": "中共中央马克思恩格斯列宁斯大林著作编译局译，人民出版社 2018 年版（选自《马克思恩格斯选集》第 3 版第 1 卷）",
+      "url": "https://www.marxists.org/chinese/marx/01.htm",
+      "files": {"zh_01.htm": "https://www.marxists.org/chinese/marx/01.htm"},
+      "encoding": "gb18030"
+    },
+    "en": {
+      "label": "Translated by Samuel Moore in cooperation with Frederick Engels, 1888 (Marx/Engels Selected Works, Vol. One, Progress Publishers, 1969). Marxists Internet Archive, CC BY-SA.",
+      "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/index.htm",
+      "files": {
+        "en_index.htm": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/index.htm",
+        "en_preface.htm": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm",
+        "en_ch01.htm": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
+        "en_ch02.htm": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch02.htm",
+        "en_ch03.htm": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch03.htm",
+        "en_ch04.htm": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch04.htm"
+      },
+      "encoding": "utf-8"
+    }
+  },
+  "sections": [
+    {"key": "p1872", "zh_anchor": "1",  "zh_title": "1872年德文版序言", "en_file": "preface", "en_heading": "The 1872 German Edition"},
+    {"key": "p1882", "zh_anchor": "2",  "zh_title": "1882年俄文版序言", "en_file": "preface", "en_heading": "The 1882 Russian Edition"},
+    {"key": "p1883", "zh_anchor": "3",  "zh_title": "1883年德文版序言", "en_file": "preface", "en_heading": "The 1883 German Edition"},
+    {"key": "p1888", "zh_anchor": "4",  "zh_title": "1888年英文版序言", "en_file": "preface", "en_heading": "The 1888 English Edition"},
+    {"key": "p1890", "zh_anchor": "5",  "zh_title": "1890年德文版序言", "en_file": "preface", "en_heading": "The 1890 German Edition"},
+    {"key": "p1892", "zh_anchor": "6",  "zh_title": "1892年波兰文版序言", "en_file": "preface", "en_heading": "The 1892 Polish Edition"},
+    {"key": "p1893", "zh_anchor": "7",  "zh_title": "1893年意大利文版序言", "en_file": "preface", "en_heading": "The 1893 Italian Edition"},
+    {"key": "pre",   "zh_anchor": "8",  "zh_title": "共产党宣言", "en_file": "ch01", "en_heading": "Manifesto of the Communist Party"},
+    {"key": "ch1",   "zh_anchor": "9",  "zh_title": "一、资产者和无产者", "en_file": "ch01", "en_heading": "Chapter I. Bourgeois and Proletarians"},
+    {"key": "ch2",   "zh_anchor": "10", "zh_title": "二、无产者和共产党人", "en_file": "ch02", "en_heading": "Chapter II. Proletarians and Communists"},
+    {"key": "ch3",   "zh_anchor": "11", "zh_title": "三、社会主义的和共产主义的文献", "en_file": "ch03", "en_heading": "Chapter III. Socialist and Communist Literature"},
+    {"key": "ch4",   "zh_anchor": "12", "zh_title": "四、共产党人对各种反对党派的态度", "en_file": "ch04", "en_heading": "Chapter IV. Position of the Communists in Relation to the Various Existing Opposition Parties"}
+  ],
+  "anchors": {
+    "_comment": "Manually verified alignment anchors [zh paragraph indices, en paragraph indices] per section (0-based). Everything between anchors is aligned automatically. Each was checked by reading both texts.",
+    "p1890": [[[1], [1]], [[2], [2]], [[3, 4, 5, 6, 7, 8, 9, 10], [3]], [[11], [4]]],
+    "p1893": [[[0], [0]], [[1], []], [[2], [1]]],
+    "ch2": [[[72], [70]], [[73], [71]], [[74], [72]], [[75, 76, 77, 78, 79, 80, 81, 82, 83, 84], [73]], [[85], [74]]]
+  },
+  "anchor_notes": {
+    "p1890": "zh reprints the whole 1882 Russian preface (zh 3-10); the en page has only the placeholder line '[ Reprint of the 1882 Russian Edition ]'.",
+    "p1893": "zh has the line 致意大利读者, absent from the en page.",
+    "ch2": "The ten measures: en is one <p> with <br> lines, zh is ten paragraphs."
+  },
+  "known_differences": [
+    "Notes are not aligned: zh uses the Central Compilation & Translation Bureau endnotes [n]; en uses Engels' notes plus MIA notes, numbered per page.",
+    "Engels' 1888 notes appear inline in zh as 〔注：……——编者注〕 and as endnotes in en.",
+    "zh-only: publication-info lines after each section (kind m) and the 人名索引 appendix.",
+    "en ch04: a separate unnumbered MIA note after '* * *' (stored as note ch04-x, listed at the end of the section)."
+  ]
+}

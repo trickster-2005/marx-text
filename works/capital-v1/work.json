@@ -1,0 +1,3277 @@
+{
+  "slug": "capital-v1",
+  "status": "published",
+  "adapter": "capital_v1",
+  "title": {
+    "zh": "资本论 第一卷",
+    "en": "Capital, Volume One"
+  },
+  "authors": {
+    "zh": "马克思",
+    "en": "Karl Marx"
+  },
+  "year": 1867,
+  "retrieved": "2026-11-26",
+  "sources": {
+    "zh": {
+      "label": "《马克思恩格斯全集》第二十三卷，人民出版社1972年版（中文马克思主义文库）",
+      "url": "https://www.marxists.org/chinese/marx/capital/index.htm",
+      "encoding": "gb18030",
+      "files": {
+        "zh_index.htm": "https://www.marxists.org/chinese/marx/capital/index.htm",
+        "zh_00.htm": "https://www.marxists.org/chinese/marx/capital/00.htm",
+        "zh_01.htm": "https://www.marxists.org/chinese/marx/capital/01.htm",
+        "zh_02.htm": "https://www.marxists.org/chinese/marx/capital/02.htm",
+        "zh_03.htm": "https://www.marxists.org/chinese/marx/capital/03.htm",
+        "zh_04.htm": "https://www.marxists.org/chinese/marx/capital/04.htm",
+        "zh_05.htm": "https://www.marxists.org/chinese/marx/capital/05.htm",
+        "zh_06.htm": "https://www.marxists.org/chinese/marx/capital/06.htm",
+        "zh_07.htm": "https://www.marxists.org/chinese/marx/capital/07.htm",
+        "zh_08.htm": "https://www.marxists.org/chinese/marx/capital/08.htm",
+        "zh_09.htm": "https://www.marxists.org/chinese/marx/capital/09.htm",
+        "zh_10.htm": "https://www.marxists.org/chinese/marx/capital/10.htm",
+        "zh_11.htm": "https://www.marxists.org/chinese/marx/capital/11.htm",
+        "zh_12.htm": "https://www.marxists.org/chinese/marx/capital/12.htm",
+        "zh_13.htm": "https://www.marxists.org/chinese/marx/capital/13.htm",
+        "zh_14.htm": "https://www.marxists.org/chinese/marx/capital/14.htm",
+        "zh_15.htm": "https://www.marxists.org/chinese/marx/capital/15.htm",
+        "zh_16.htm": "https://www.marxists.org/chinese/marx/capital/16.htm",
+        "zh_17.htm": "https://www.marxists.org/chinese/marx/capital/17.htm",
+        "zh_18.htm": "https://www.marxists.org/chinese/marx/capital/18.htm",
+        "zh_19.htm": "https://www.marxists.org/chinese/marx/capital/19.htm",
+        "zh_20.htm": "https://www.marxists.org/chinese/marx/capital/20.htm",
+        "zh_21.htm": "https://www.marxists.org/chinese/marx/capital/21.htm",
+        "zh_22.htm": "https://www.marxists.org/chinese/marx/capital/22.htm",
+        "zh_23.htm": "https://www.marxists.org/chinese/marx/capital/23.htm",
+        "zh_24.htm": "https://www.marxists.org/chinese/marx/capital/24.htm",
+        "zh_25.htm": "https://www.marxists.org/chinese/marx/capital/25.htm"
+      }
+    },
+    "en": {
+      "label": "Marxists Internet Archive：First English edition of 1887 (4th German edition changes included as indicated), translated by Samuel Moore and Edward Aveling, edited by Frederick Engels",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/index.htm",
+      "encoding": "cp1252 (pages declare iso-8859-1)",
+      "files": {
+        "en_index.htm": "https://www.marxists.org/archive/marx/works/1867-c1/index.htm",
+        "en_part0.htm": "https://www.marxists.org/archive/marx/works/1867-c1/part0.htm",
+        "en_dedicate.htm": "https://www.marxists.org/archive/marx/works/1867-c1/dedicate.htm",
+        "en_p1.htm": "https://www.marxists.org/archive/marx/works/1867-c1/p1.htm",
+        "en_p2.htm": "https://www.marxists.org/archive/marx/works/1867-c1/p2.htm",
+        "en_p3.htm": "https://www.marxists.org/archive/marx/works/1867-c1/p3.htm",
+        "en_p4.htm": "https://www.marxists.org/archive/marx/works/1867-c1/p4.htm",
+        "en_p5.htm": "https://www.marxists.org/archive/marx/works/1867-c1/p5.htm",
+        "en_p6.htm": "https://www.marxists.org/archive/marx/works/1867-c1/p6.htm",
+        "en_p7.htm": "https://www.marxists.org/archive/marx/works/1867-c1/p7.htm",
+        "en_ch01.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+        "en_ch02.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch02.htm",
+        "en_ch03.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch03.htm",
+        "en_ch04.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch04.htm",
+        "en_ch05.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch05.htm",
+        "en_ch06.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm",
+        "en_ch07.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+        "en_ch08.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch08.htm",
+        "en_ch09.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch09.htm",
+        "en_ch10.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm",
+        "en_ch11.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch11.htm",
+        "en_ch12.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch12.htm",
+        "en_ch13.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch13.htm",
+        "en_ch14.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch14.htm",
+        "en_ch15.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch15.htm",
+        "en_ch16.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch16.htm",
+        "en_ch17.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch17.htm",
+        "en_ch18.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch18.htm",
+        "en_ch19.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch19.htm",
+        "en_ch20.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch20.htm",
+        "en_ch21.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch21.htm",
+        "en_ch22.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch22.htm",
+        "en_ch23.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch23.htm",
+        "en_ch24.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch24.htm",
+        "en_ch25.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch25.htm",
+        "en_ch26.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch26.htm",
+        "en_ch27.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch27.htm",
+        "en_ch28.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch28.htm",
+        "en_ch29.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch29.htm",
+        "en_ch30.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch30.htm",
+        "en_ch31.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch31.htm",
+        "en_ch32.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch32.htm",
+        "en_ch33.htm": "https://www.marxists.org/archive/marx/works/1867-c1/ch33.htm"
+      }
+    }
+  },
+  "chapter_map": [
+    {
+      "key": "ch01",
+      "zh": [
+        "ch01"
+      ],
+      "en": [
+        "ch01"
+      ]
+    },
+    {
+      "key": "ch02",
+      "zh": [
+        "ch02"
+      ],
+      "en": [
+        "ch02"
+      ]
+    },
+    {
+      "key": "ch03",
+      "zh": [
+        "ch03"
+      ],
+      "en": [
+        "ch03"
+      ]
+    },
+    {
+      "key": "ch04",
+      "zh": [
+        "ch04"
+      ],
+      "en": [
+        "ch04",
+        "ch05",
+        "ch06"
+      ]
+    },
+    {
+      "key": "ch05",
+      "zh": [
+        "ch05"
+      ],
+      "en": [
+        "ch07"
+      ]
+    },
+    {
+      "key": "ch06",
+      "zh": [
+        "ch06"
+      ],
+      "en": [
+        "ch08"
+      ]
+    },
+    {
+      "key": "ch07",
+      "zh": [
+        "ch07"
+      ],
+      "en": [
+        "ch09"
+      ]
+    },
+    {
+      "key": "ch08",
+      "zh": [
+        "ch08"
+      ],
+      "en": [
+        "ch10"
+      ]
+    },
+    {
+      "key": "ch09",
+      "zh": [
+        "ch09"
+      ],
+      "en": [
+        "ch11"
+      ]
+    },
+    {
+      "key": "ch10",
+      "zh": [
+        "ch10"
+      ],
+      "en": [
+        "ch12"
+      ]
+    },
+    {
+      "key": "ch11",
+      "zh": [
+        "ch11"
+      ],
+      "en": [
+        "ch13"
+      ]
+    },
+    {
+      "key": "ch12",
+      "zh": [
+        "ch12"
+      ],
+      "en": [
+        "ch14"
+      ]
+    },
+    {
+      "key": "ch13",
+      "zh": [
+        "ch13"
+      ],
+      "en": [
+        "ch15"
+      ]
+    },
+    {
+      "key": "ch14",
+      "zh": [
+        "ch14"
+      ],
+      "en": [
+        "ch16"
+      ]
+    },
+    {
+      "key": "ch15",
+      "zh": [
+        "ch15"
+      ],
+      "en": [
+        "ch17"
+      ]
+    },
+    {
+      "key": "ch16",
+      "zh": [
+        "ch16"
+      ],
+      "en": [
+        "ch18"
+      ]
+    },
+    {
+      "key": "ch17",
+      "zh": [
+        "ch17"
+      ],
+      "en": [
+        "ch19"
+      ]
+    },
+    {
+      "key": "ch18",
+      "zh": [
+        "ch18"
+      ],
+      "en": [
+        "ch20"
+      ]
+    },
+    {
+      "key": "ch19",
+      "zh": [
+        "ch19"
+      ],
+      "en": [
+        "ch21"
+      ]
+    },
+    {
+      "key": "ch20",
+      "zh": [
+        "ch20"
+      ],
+      "en": [
+        "ch22"
+      ]
+    },
+    {
+      "key": "ch21",
+      "zh": [
+        "ch21"
+      ],
+      "en": [
+        "ch23"
+      ]
+    },
+    {
+      "key": "ch22",
+      "zh": [
+        "ch22"
+      ],
+      "en": [
+        "ch24"
+      ]
+    },
+    {
+      "key": "ch23",
+      "zh": [
+        "ch23"
+      ],
+      "en": [
+        "ch25"
+      ]
+    },
+    {
+      "key": "ch24",
+      "zh": [
+        "ch24"
+      ],
+      "en": [
+        "ch26",
+        "ch27",
+        "ch28",
+        "ch29",
+        "ch30",
+        "ch31",
+        "ch32"
+      ]
+    },
+    {
+      "key": "ch25",
+      "zh": [
+        "ch25"
+      ],
+      "en": [
+        "ch33"
+      ]
+    }
+  ],
+  "preface_map": [
+    {
+      "key": "dedication",
+      "zh": "zh_index.htm (献给…威廉·沃尔弗 block)",
+      "en": "en_dedicate.htm"
+    },
+    {
+      "key": "p1-1867",
+      "zh_heading": "第一版序言",
+      "en": "en_p1.htm"
+    },
+    {
+      "key": "a2-1873",
+      "zh_heading": "第二版跋",
+      "en": "en_p3.htm"
+    },
+    {
+      "key": "pfr",
+      "zh_heading": "法文版序言",
+      "en": "en_p2.htm"
+    },
+    {
+      "key": "afr",
+      "zh_heading": "法文版跋",
+      "en": "en_p4.htm"
+    },
+    {
+      "key": "p3-1883",
+      "zh_heading": "第三版序言",
+      "en": "en_p5.htm"
+    },
+    {
+      "key": "pen-1886",
+      "zh_heading": "英文版序言",
+      "en": "en_p6.htm"
+    },
+    {
+      "key": "p4-1890",
+      "zh_heading": "第四版序言",
+      "en": "en_p7.htm"
+    }
+  ],
+  "en_only": [
+    "en commodity.htm (Ch.1 per First German Edition)",
+    "en appendix.htm (The Value-Form)",
+    "en letter.htm (Marx's thank-you letter to Engels)",
+    "en index (subject index)"
+  ],
+  "anchors": {
+    "ch01": [
+      [
+        [
+          0
+        ],
+        []
+      ],
+      [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          27
+        ],
+        [
+          23,
+          24
+        ]
+      ],
+      [
+        [
+          44
+        ],
+        [
+          42,
+          43
+        ]
+      ],
+      [
+        [
+          151,
+          152
+        ],
+        [
+          150
+        ]
+      ],
+      [
+        [
+          153
+        ],
+        [
+          151
+        ]
+      ],
+      [
+        [
+          154
+        ],
+        [
+          152,
+          153
+        ]
+      ]
+    ],
+    "ch02": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ]
+    ],
+    "ch03": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          24
+        ],
+        [
+          26,
+          27
+        ]
+      ],
+      [
+        [
+          35
+        ],
+        [
+          38,
+          39
+        ]
+      ],
+      [
+        [
+          77
+        ],
+        [
+          80,
+          81
+        ]
+      ]
+    ],
+    "ch04": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          34
+        ],
+        [
+          32
+        ]
+      ],
+      [
+        [
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        [
+          33
+        ]
+      ],
+      [
+        [
+          40
+        ],
+        [
+          34
+        ]
+      ],
+      [
+        [
+          41
+        ],
+        [
+          35
+        ]
+      ]
+    ],
+    "ch05": [
+      [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          27
+        ],
+        [
+          28,
+          29
+        ]
+      ]
+    ],
+    "ch07": [
+      [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          19
+        ],
+        [
+          20
+        ]
+      ],
+      [
+        [
+          20,
+          21
+        ],
+        [
+          21
+        ]
+      ],
+      [
+        [
+          22
+        ],
+        [
+          22
+        ]
+      ],
+      [
+        [
+          23
+        ],
+        [
+          23,
+          24
+        ]
+      ],
+      [
+        [
+          39
+        ],
+        [
+          41,
+          42
+        ]
+      ],
+      [
+        [
+          45
+        ],
+        [
+          49,
+          50
+        ]
+      ]
+    ],
+    "ch08": [
+      [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          12
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      [
+        [
+          34
+        ],
+        [
+          44,
+          45
+        ]
+      ],
+      [
+        [
+          81
+        ],
+        [
+          91,
+          92
+        ]
+      ],
+      [
+        [
+          103
+        ],
+        [
+          118,
+          119
+        ]
+      ],
+      [
+        [
+          130
+        ],
+        [
+          145,
+          146
+        ]
+      ],
+      [
+        [
+          169
+        ],
+        [
+          184
+        ]
+      ],
+      [
+        [
+          170,
+          171
+        ],
+        [
+          185
+        ]
+      ],
+      [
+        [
+          172
+        ],
+        [
+          186
+        ]
+      ],
+      [
+        [
+          173,
+          174
+        ],
+        [
+          187
+        ]
+      ],
+      [
+        [
+          175,
+          176,
+          177,
+          178
+        ],
+        [
+          188,
+          189
+        ]
+      ],
+      [
+        [
+          203
+        ],
+        [
+          213,
+          214
+        ]
+      ]
+    ],
+    "ch10": [
+      [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "ch12": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          8
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      [
+        [
+          16
+        ],
+        [
+          19,
+          20
+        ]
+      ],
+      [
+        [
+          31
+        ],
+        [
+          35,
+          36
+        ]
+      ],
+      [
+        [
+          43
+        ],
+        [
+          48,
+          49
+        ]
+      ]
+    ],
+    "ch13": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          24
+        ],
+        [
+          27,
+          28
+        ]
+      ],
+      [
+        [
+          37
+        ],
+        [
+          41,
+          42
+        ]
+      ],
+      [
+        [
+          39
+        ],
+        [
+          44
+        ]
+      ],
+      [
+        [
+          67
+        ],
+        [
+          68
+        ]
+      ],
+      [
+        [
+          82
+        ],
+        [
+          79
+        ]
+      ],
+      [
+        [
+          107
+        ],
+        [
+          99
+        ]
+      ],
+      [
+        [
+          108
+        ],
+        [
+          100
+        ]
+      ],
+      [
+        [
+          114
+        ],
+        [
+          106,
+          107
+        ]
+      ],
+      [
+        [
+          134
+        ],
+        [
+          120,
+          121
+        ]
+      ],
+      [
+        [
+          143
+        ],
+        [
+          135
+        ]
+      ],
+      [
+        [
+          144,
+          145,
+          146
+        ],
+        [
+          136
+        ]
+      ],
+      [
+        [
+          147,
+          148,
+          149
+        ],
+        [
+          137
+        ]
+      ],
+      [
+        [
+          150
+        ],
+        [
+          138
+        ]
+      ],
+      [
+        [
+          151
+        ],
+        [
+          139,
+          140,
+          141
+        ]
+      ],
+      [
+        [
+          172
+        ],
+        [
+          158,
+          159
+        ]
+      ],
+      [
+        [
+          190
+        ],
+        [
+          179,
+          180
+        ]
+      ],
+      [
+        [
+          198
+        ],
+        [
+          188
+        ]
+      ],
+      [
+        [
+          199
+        ],
+        [
+          190
+        ]
+      ],
+      [
+        [
+          214
+        ],
+        [
+          205,
+          206
+        ]
+      ],
+      [
+        [
+          215
+        ],
+        [
+          207
+        ]
+      ],
+      [
+        [
+          217
+        ],
+        [
+          209
+        ]
+      ],
+      [
+        [
+          220
+        ],
+        [
+          212
+        ]
+      ],
+      [
+        [
+          229
+        ],
+        [
+          221
+        ]
+      ],
+      [
+        [
+          231
+        ],
+        [
+          223
+        ]
+      ],
+      [
+        [
+          232,
+          233,
+          234,
+          235,
+          236
+        ],
+        [
+          224
+        ]
+      ],
+      [
+        [
+          237
+        ],
+        [
+          225
+        ]
+      ],
+      [
+        [
+          238
+        ],
+        [
+          226
+        ]
+      ],
+      [
+        [
+          254
+        ],
+        [
+          240
+        ]
+      ],
+      [
+        [
+          255
+        ],
+        [
+          241
+        ]
+      ],
+      [
+        [
+          256
+        ],
+        [
+          242
+        ]
+      ],
+      [
+        [
+          257
+        ],
+        [
+          243,
+          244
+        ]
+      ],
+      [
+        [
+          276
+        ],
+        [
+          261,
+          262
+        ]
+      ],
+      [
+        [
+          349
+        ],
+        [
+          332,
+          333
+        ]
+      ]
+    ],
+    "ch14": [
+      [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "ch15": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      [
+        [
+          17
+        ],
+        [
+          18,
+          19
+        ]
+      ],
+      [
+        [
+          21
+        ],
+        [
+          23,
+          24
+        ]
+      ],
+      [
+        [
+          22
+        ],
+        [
+          25
+        ]
+      ],
+      [
+        [
+          23
+        ],
+        [
+          30
+        ]
+      ],
+      [
+        [
+          28
+        ],
+        [
+          35,
+          36
+        ]
+      ]
+    ],
+    "ch16": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          13
+        ],
+        [
+          15,
+          16,
+          17
+        ]
+      ],
+      [
+        [
+          14
+        ],
+        [
+          18
+        ]
+      ],
+      [
+        [
+          15
+        ],
+        [
+          19
+        ]
+      ],
+      [
+        [
+          16
+        ],
+        [
+          20
+        ]
+      ],
+      [
+        [
+          17
+        ],
+        [
+          21,
+          22,
+          23,
+          24,
+          25
+        ]
+      ]
+    ],
+    "ch17": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ]
+    ],
+    "ch18": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          14
+        ]
+      ],
+      [
+        [
+          11
+        ],
+        [
+          15
+        ]
+      ],
+      [
+        [
+          12
+        ],
+        [
+          16
+        ]
+      ],
+      [
+        [
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          17,
+          18,
+          19
+        ]
+      ],
+      [
+        [
+          17
+        ],
+        [
+          20
+        ]
+      ]
+    ],
+    "ch20": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          8
+        ],
+        [
+          8,
+          9,
+          10
+        ]
+      ],
+      [
+        [
+          9
+        ],
+        [
+          11
+        ]
+      ],
+      [
+        [
+          10,
+          11
+        ],
+        [
+          12
+        ]
+      ]
+    ],
+    "ch21": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          7
+        ],
+        [
+          6
+        ]
+      ]
+    ],
+    "ch22": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          41
+        ],
+        [
+          39,
+          40
+        ]
+      ],
+      [
+        [
+          49
+        ],
+        [
+          50,
+          51
+        ]
+      ],
+      [
+        [
+          59
+        ],
+        [
+          63,
+          64,
+          65
+        ]
+      ],
+      [
+        [
+          60
+        ],
+        [
+          66,
+          67,
+          68
+        ]
+      ],
+      [
+        [
+          61
+        ],
+        [
+          69
+        ]
+      ],
+      [
+        [
+          62
+        ],
+        [
+          70
+        ]
+      ],
+      [
+        [
+          63
+        ],
+        [
+          71
+        ]
+      ],
+      [
+        [
+          64
+        ],
+        [
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78
+        ]
+      ],
+      [
+        [
+          65
+        ],
+        [
+          79
+        ]
+      ],
+      [
+        [
+          66
+        ],
+        [
+          80,
+          81
+        ]
+      ],
+      [
+        [
+          68
+        ],
+        [
+          83
+        ]
+      ],
+      [
+        [
+          69,
+          70
+        ],
+        [
+          84
+        ]
+      ],
+      [
+        [
+          71
+        ],
+        [
+          85
+        ]
+      ],
+      [
+        [
+          99
+        ],
+        [
+          111,
+          112
+        ]
+      ]
+    ],
+    "ch23": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          18
+        ],
+        [
+          18,
+          19
+        ]
+      ],
+      [
+        [
+          35
+        ],
+        [
+          37,
+          38
+        ]
+      ],
+      [
+        [
+          57
+        ],
+        [
+          60,
+          61
+        ]
+      ],
+      [
+        [
+          83
+        ],
+        [
+          86,
+          87
+        ]
+      ],
+      [
+        [
+          84
+        ],
+        [
+          88
+        ]
+      ],
+      [
+        [
+          86
+        ],
+        [
+          90
+        ]
+      ],
+      [
+        [
+          87
+        ],
+        [
+          91
+        ]
+      ],
+      [
+        [
+          88
+        ],
+        [
+          92,
+          93
+        ]
+      ],
+      [
+        [
+          89,
+          90
+        ],
+        [
+          94
+        ]
+      ],
+      [
+        [
+          91
+        ],
+        [
+          95,
+          96
+        ]
+      ],
+      [
+        [
+          92
+        ],
+        [
+          98
+        ]
+      ],
+      [
+        [
+          93
+        ],
+        [
+          99
+        ]
+      ],
+      [
+        [
+          94
+        ],
+        [
+          100
+        ]
+      ],
+      [
+        [
+          106
+        ],
+        [
+          112
+        ]
+      ],
+      [
+        [
+          109
+        ],
+        [
+          115
+        ]
+      ],
+      [
+        [
+          110
+        ],
+        [
+          116
+        ]
+      ],
+      [
+        [
+          111
+        ],
+        [
+          117,
+          118,
+          119
+        ]
+      ],
+      [
+        [
+          112
+        ],
+        [
+          120
+        ]
+      ],
+      [
+        [
+          113,
+          114
+        ],
+        [
+          122
+        ]
+      ],
+      [
+        [
+          115
+        ],
+        [
+          123
+        ]
+      ],
+      [
+        [
+          138,
+          139,
+          140
+        ],
+        [
+          148
+        ]
+      ],
+      [
+        [
+          141
+        ],
+        [
+          149
+        ]
+      ],
+      [
+        [
+          144
+        ],
+        [
+          152
+        ]
+      ],
+      [
+        [
+          148
+        ],
+        [
+          155
+        ]
+      ],
+      [
+        [
+          149,
+          150
+        ],
+        [
+          156
+        ]
+      ],
+      [
+        [
+          151,
+          152
+        ],
+        [
+          157
+        ]
+      ],
+      [
+        [
+          155
+        ],
+        [
+          160
+        ]
+      ],
+      [
+        [
+          164
+        ],
+        [
+          167
+        ]
+      ],
+      [
+        [
+          165,
+          166
+        ],
+        [
+          168
+        ]
+      ],
+      [
+        [
+          167
+        ],
+        [
+          169
+        ]
+      ],
+      [
+        [
+          168
+        ],
+        [
+          170
+        ]
+      ],
+      [
+        [
+          169
+        ],
+        [
+          171
+        ]
+      ],
+      [
+        [
+          170
+        ],
+        [
+          172
+        ]
+      ],
+      [
+        [
+          171
+        ],
+        [
+          173
+        ]
+      ],
+      [
+        [
+          183
+        ],
+        [
+          187
+        ]
+      ],
+      [
+        [
+          184
+        ],
+        [
+          191,
+          192,
+          193
+        ]
+      ],
+      [
+        [
+          185
+        ],
+        [
+          194
+        ]
+      ],
+      [
+        [
+          190
+        ],
+        [
+          199
+        ]
+      ],
+      [
+        [
+          191
+        ],
+        [
+          200
+        ]
+      ],
+      [
+        [
+          192
+        ],
+        [
+          202
+        ]
+      ],
+      [
+        [
+          193
+        ],
+        [
+          203
+        ]
+      ],
+      [
+        [
+          194
+        ],
+        [
+          204
+        ]
+      ],
+      [
+        [
+          195
+        ],
+        [
+          205
+        ]
+      ],
+      [
+        [
+          196
+        ],
+        [
+          206,
+          207
+        ]
+      ],
+      [
+        [
+          197
+        ],
+        [
+          209
+        ]
+      ],
+      [
+        [
+          199
+        ],
+        [
+          211
+        ]
+      ],
+      [
+        [
+          200
+        ],
+        [
+          212
+        ]
+      ],
+      [
+        [
+          201
+        ],
+        [
+          213,
+          214
+        ]
+      ],
+      [
+        [
+          202
+        ],
+        [
+          215
+        ]
+      ],
+      [
+        [
+          203
+        ],
+        [
+          216
+        ]
+      ],
+      [
+        [
+          208
+        ],
+        [
+          221
+        ]
+      ],
+      [
+        [
+          210
+        ],
+        [
+          223
+        ]
+      ],
+      [
+        [
+          212
+        ],
+        [
+          225
+        ]
+      ],
+      [
+        [
+          214
+        ],
+        [
+          227
+        ]
+      ],
+      [
+        [
+          216
+        ],
+        [
+          229
+        ]
+      ],
+      [
+        [
+          217
+        ],
+        [
+          230
+        ]
+      ],
+      [
+        [
+          218
+        ],
+        [
+          232
+        ]
+      ],
+      [
+        [
+          219
+        ],
+        [
+          233
+        ]
+      ],
+      [
+        [
+          220
+        ],
+        [
+          235
+        ]
+      ],
+      [
+        [
+          223
+        ],
+        [
+          238
+        ]
+      ],
+      [
+        [
+          225
+        ],
+        [
+          240
+        ]
+      ],
+      [
+        [
+          239
+        ],
+        [
+          254
+        ]
+      ],
+      [
+        [
+          240
+        ],
+        [
+          255
+        ]
+      ],
+      [
+        [
+          241
+        ],
+        [
+          256
+        ]
+      ],
+      [
+        [
+          242
+        ],
+        [
+          259
+        ]
+      ],
+      [
+        [
+          243
+        ],
+        [
+          261,
+          262,
+          263,
+          264
+        ]
+      ],
+      [
+        [
+          244
+        ],
+        [
+          265
+        ]
+      ],
+      [
+        [
+          245
+        ],
+        [
+          270
+        ]
+      ],
+      [
+        [
+          246
+        ],
+        [
+          273
+        ]
+      ],
+      [
+        [
+          247
+        ],
+        [
+          274
+        ]
+      ],
+      [
+        [
+          248
+        ],
+        [
+          275
+        ]
+      ],
+      [
+        [
+          249
+        ],
+        [
+          276
+        ]
+      ],
+      [
+        [
+          250
+        ],
+        [
+          277
+        ]
+      ],
+      [
+        [
+          251
+        ],
+        [
+          278
+        ]
+      ],
+      [
+        [
+          252
+        ],
+        [
+          279
+        ]
+      ],
+      [
+        [
+          253
+        ],
+        [
+          280
+        ]
+      ],
+      [
+        [
+          254
+        ],
+        [
+          282
+        ]
+      ],
+      [
+        [
+          255
+        ],
+        [
+          283
+        ]
+      ],
+      [
+        [
+          256
+        ],
+        [
+          284
+        ]
+      ],
+      [
+        [
+          257
+        ],
+        [
+          285
+        ]
+      ],
+      [
+        [
+          258
+        ],
+        [
+          286,
+          287,
+          288
+        ]
+      ],
+      [
+        [
+          268
+        ],
+        [
+          298
+        ]
+      ],
+      [
+        [
+          269
+        ],
+        [
+          299
+        ]
+      ],
+      [
+        [
+          270,
+          271
+        ],
+        [
+          300
+        ]
+      ],
+      [
+        [
+          272
+        ],
+        [
+          301
+        ]
+      ],
+      [
+        [
+          273
+        ],
+        [
+          302
+        ]
+      ],
+      [
+        [
+          274
+        ],
+        [
+          303,
+          304,
+          305
+        ]
+      ],
+      [
+        [
+          275
+        ],
+        [
+          306
+        ]
+      ],
+      [
+        [
+          276
+        ],
+        [
+          307
+        ]
+      ]
+    ],
+    "ch24": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      [
+        [
+          11
+        ],
+        [
+          12
+        ]
+      ],
+      [
+        [
+          12,
+          13,
+          14
+        ],
+        [
+          13
+        ]
+      ],
+      [
+        [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        [
+          14
+        ]
+      ],
+      [
+        [
+          23,
+          24,
+          25
+        ],
+        [
+          15
+        ]
+      ],
+      [
+        [
+          26
+        ],
+        [
+          16
+        ]
+      ],
+      [
+        [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        [
+          23
+        ]
+      ],
+      [
+        [
+          45
+        ],
+        [
+          24
+        ]
+      ],
+      [
+        [
+          46
+        ],
+        [
+          25
+        ]
+      ],
+      [
+        [
+          47,
+          48,
+          49
+        ],
+        [
+          26
+        ]
+      ],
+      [
+        [
+          50
+        ],
+        [
+          27
+        ]
+      ],
+      [
+        [
+          54
+        ],
+        [
+          31
+        ]
+      ],
+      [
+        [
+          72
+        ],
+        [
+          49
+        ]
+      ],
+      [
+        [
+          77
+        ],
+        [
+          53
+        ]
+      ],
+      [
+        [
+          84
+        ],
+        [
+          58
+        ]
+      ],
+      [
+        [
+          117
+        ],
+        [
+          91
+        ]
+      ],
+      [
+        [
+          118,
+          119,
+          120,
+          121
+        ],
+        [
+          92
+        ]
+      ]
+    ],
+    "ch25": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        []
+      ],
+      [
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          6
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          7
+        ],
+        [
+          3
+        ]
+      ],
+      [
+        [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          17,
+          18
+        ],
+        [
+          5
+        ]
+      ],
+      [
+        [
+          19,
+          20,
+          21
+        ],
+        [
+          6
+        ]
+      ],
+      [
+        [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        [
+          7
+        ]
+      ],
+      [
+        [
+          28,
+          29
+        ],
+        [
+          8
+        ]
+      ],
+      [
+        [
+          30,
+          31,
+          32
+        ],
+        [
+          9
+        ]
+      ],
+      [
+        [
+          33,
+          34,
+          35
+        ],
+        [
+          10
+        ]
+      ],
+      [
+        [
+          36
+        ],
+        [
+          11
+        ]
+      ],
+      [
+        [
+          37
+        ],
+        [
+          12
+        ]
+      ]
+    ],
+    "ded": [
+      [
+        [
+          0
+        ],
+        []
+      ],
+      [
+        [
+          1
+        ],
+        []
+      ],
+      [
+        [
+          2
+        ],
+        []
+      ],
+      [
+        [
+          3
+        ],
+        []
+      ],
+      [
+        [
+          4,
+          5
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "p1867": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          14
+        ],
+        [
+          14
+        ]
+      ],
+      [
+        [
+          15,
+          16
+        ],
+        [
+          15
+        ]
+      ]
+    ],
+    "a1873": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          31
+        ],
+        [
+          29
+        ]
+      ],
+      [
+        [
+          32,
+          33
+        ],
+        [
+          30
+        ]
+      ]
+    ],
+    "pfr1872": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          6
+        ],
+        [
+          6
+        ]
+      ],
+      [
+        [
+          7,
+          8
+        ],
+        [
+          7
+        ]
+      ]
+    ],
+    "afr1875": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      [
+        [
+          4,
+          5
+        ],
+        [
+          4
+        ]
+      ]
+    ],
+    "p1883": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          8
+        ],
+        [
+          8
+        ]
+      ],
+      [
+        [
+          9
+        ],
+        [
+          9
+        ]
+      ],
+      [
+        [
+          10,
+          11
+        ],
+        [
+          10
+        ]
+      ]
+    ],
+    "p1886": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          7
+        ],
+        [
+          7
+        ]
+      ],
+      [
+        [
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      [
+        [
+          9,
+          10
+        ],
+        [
+          10
+        ]
+      ]
+    ],
+    "p1890": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          13
+        ],
+        [
+          13
+        ]
+      ],
+      [
+        [
+          14,
+          15
+        ],
+        [
+          14
+        ]
+      ],
+      [
+        [
+          16
+        ],
+        [
+          15
+        ]
+      ],
+      [
+        [
+          17
+        ],
+        [
+          16
+        ]
+      ],
+      [
+        [
+          18,
+          19,
+          20
+        ],
+        [
+          17
+        ]
+      ],
+      [
+        [
+          21
+        ],
+        [
+          18,
+          19
+        ]
+      ],
+      [
+        [
+          22
+        ],
+        [
+          20
+        ]
+      ],
+      [
+        [
+          23,
+          24
+        ],
+        [
+          21
+        ]
+      ]
+    ]
+  },
+  "recon_notes": [
+    "CHAPTER NUMBERING DIFFERS: zh follows the German edition (25 chapters), en the 1887 English edition (33). zh 4 = en 4-6 (zh sections 1-3 = en chapters 4,5,6); zh 5-23 = en 7-25; zh 24 = en 26-32 (zh sections 1-7); zh 25 = en 33. Part (篇) boundaries also differ; build the TOC from zh structure and show en chapter numbers alongside.",
+    "zh pages mix <p> and <br><br> paragraphing; section headings are <h*> (e.g. '1、商品的两个因素…', 'A、…'); deeper sub-headings like '(1)…', '(a)…' may be plain paragraphs - check.",
+    "zh has TWO note series on the same page: [n] = Marx's own footnotes, 【n】 = editors' notes (with ——第xx页 page refs). Keep both, label them distinctly.",
+    "DATA GAP: zh pages 10-16 and 21-25 contain NO footnotes at all on marxists.org (no notes area, no markers in the text; checked 2026-11-26 while adding Part IV). Show a visible notice on each of those chapters; do not fill from elsewhere unless the user supplies a source.",
+    "zh 01.htm opens with a table of contents block (1、2、3、A、B…) before the text - exclude it as navigation, verify it is not counted as content.",
+    "zh chapter titles use ideographic spaces for letter-spacing (交　换　过　程); keep the text as is, it is the source.",
+    "en ch01.htm is ~157 KB; Capital is long, so the site must load one chapter at a time (data/<chapter>.json)."
+  ],
+  "build_chapters": [
+    "ch01",
+    "ch02",
+    "ch03",
+    "ch04",
+    "ch05",
+    "ch06",
+    "ch07",
+    "ch08",
+    "ch09",
+    "ch10",
+    "ch11",
+    "ch12",
+    "ch13",
+    "ch14",
+    "ch15",
+    "ch16",
+    "ch17",
+    "ch18",
+    "ch19",
+    "ch20",
+    "ch21",
+    "ch22",
+    "ch23",
+    "ch24",
+    "ch25"
+  ],
+  "chapter_titles": {
+    "ch01": [
+      "第一章　商品",
+      "Chapter 1: Commodities",
+      "p1"
+    ],
+    "ch02": [
+      "第二章　交换过程",
+      "Chapter 2: Exchange",
+      "p1"
+    ],
+    "ch03": [
+      "第三章　货币或商品流通",
+      "Chapter 3: Money, or the Circulation of Commodities",
+      "p1"
+    ],
+    "ch04": [
+      "第四章　货币转化为资本",
+      "The Transformation of Money into Capital",
+      "p2"
+    ],
+    "ch05": [
+      "第五章　劳动过程和价值增殖过程",
+      "The Labour-Process and the Process of Producing Surplus-Value",
+      "p3"
+    ],
+    "ch06": [
+      "第六章　不变资本和可变资本",
+      "Constant Capital and Variable Capital",
+      "p3"
+    ],
+    "ch07": [
+      "第七章　剩余价值率",
+      "The Rate of Surplus-Value",
+      "p3"
+    ],
+    "ch08": [
+      "第八章　工作日",
+      "The Working-Day",
+      "p3"
+    ],
+    "ch09": [
+      "第九章　剩余价值率和剩余价值量",
+      "Rate and Mass of Surplus-Value",
+      "p3"
+    ],
+    "ch10": [
+      "第十章　相对剩余价值的概念",
+      "The Concept of Relative Surplus-Value",
+      "p4"
+    ],
+    "ch11": [
+      "第十一章　协作",
+      "Co-operation",
+      "p4"
+    ],
+    "ch12": [
+      "第十二章　分工和工场手工业",
+      "Division of Labour and Manufacture",
+      "p4"
+    ],
+    "ch13": [
+      "第十三章　机器和大工业",
+      "Machinery and Modern Industry",
+      "p4"
+    ],
+    "ch14": [
+      "第十四章　绝对剩余价值和相对剩余价值",
+      "Absolute and Relative Surplus-Value",
+      "p5"
+    ],
+    "ch15": [
+      "第十五章　劳动力价格和剩余价值的量的变化",
+      "Changes of Magnitude in the Price of Labour-Power and in Surplus-Value",
+      "p5"
+    ],
+    "ch16": [
+      "第十六章　剩余价值率的各种公式",
+      "Various Formula for the Rate of Surplus-Value",
+      "p5"
+    ],
+    "ch17": [
+      "第十七章　劳动力的价值或价格转化为工资",
+      "The Transformation of the Value (and Respective Price) of Labour-Power into Wages",
+      "p6"
+    ],
+    "ch18": [
+      "第十八章　计时工资",
+      "Time-Wages",
+      "p6"
+    ],
+    "ch19": [
+      "第十九章　计件工资",
+      "Piece-Wages",
+      "p6"
+    ],
+    "ch20": [
+      "第二十章　工资的国民差异",
+      "National Differences of Wages",
+      "p6"
+    ],
+    "ch21": [
+      "第二十一章　简单再生产",
+      "Simple Reproduction",
+      "p7"
+    ],
+    "ch22": [
+      "第二十二章　剩余价值转化为资本",
+      "Conversion of Surplus-Value into Capital",
+      "p7"
+    ],
+    "ch23": [
+      "第二十三章　资本主义积累的一般规律",
+      "The General Law of Capitalist Accumulation",
+      "p7"
+    ],
+    "ch24": [
+      "第二十四章　所谓原始积累",
+      "Primitive Accumulation",
+      "p7"
+    ],
+    "ch25": [
+      "第二十五章　现代殖民理论",
+      "The Modern Theory of Colonisation",
+      "p7"
+    ]
+  },
+  "parts": [
+    {
+      "key": "p0",
+      "zh": "序和跋",
+      "en": "Prefaces and Afterwords"
+    },
+    {
+      "key": "p1",
+      "zh": "第一篇　商品和货币",
+      "en": "Part I: Commodities and Money"
+    },
+    {
+      "key": "p2",
+      "zh": "第二篇　货币转化为资本",
+      "en": "Part II: The Transformation of Money into Capital"
+    },
+    {
+      "key": "p3",
+      "zh": "第三篇　绝对剩余价值的生产",
+      "en": "Part III: The Production of Absolute Surplus-Value"
+    },
+    {
+      "key": "p4",
+      "zh": "第四篇　相对剩余价值的生产",
+      "en": "Part IV: Production of Relative Surplus Value"
+    },
+    {
+      "key": "p5",
+      "zh": "第五篇　绝对剩余价值和相对剩余价值的生产",
+      "en": "Part V: The Production of Absolute and of Relative Surplus-Value"
+    },
+    {
+      "key": "p6",
+      "zh": "第六篇　工资",
+      "en": "Part VI: Wages"
+    },
+    {
+      "key": "p7",
+      "zh": "第七篇　资本的积累过程",
+      "en": "Part VII: The Accumulation of Capital"
+    }
+  ],
+  "anchor_notes": {
+    "ch01": "中文頁首「第一卷　资本的生产过程」英文沒有（英文頁首是篇名 Part I）。英文各節分成「SECTION n」與節名兩個標題，和中文的一個節名配成一組。中文把價格形式「20码麻布=2镑。」另起一段（中 152），英文在同段（英 150）末尾。",
+    "ch02": "英文把「The persons exist for one another merely as representatives of ... commodities」另起一段（英 2），中文在第一段末尾（「在这里，人们彼此只是作为商品的代表……」）。",
+    "ch03": "英文各節分成「SECTION n」與節名兩個標題，和中文的一個節名配成一組。英文把「C — M. First metamorphosis, or sale」作小標題，中文寫在段首（「Ｗ—Ｇ。商品的第一形态变化或卖。」，中 35）。",
+    "ch04": "中文頁首的「第二篇　货币转化为资本」「第四章　货币转化为资本」兩行對英文的篇名 Part II（英文本篇分三章，中文是一章三節）；中文第1節「1、资本的总公式」對英文 Chapter Four 的標題。中文把孔狄亞克、某人的兩段引文各自另起一段（中 35–39），英文是一整段（英 33）。",
+    "ch05": "中文頁首「第五章」對英文的篇名 Part III 與章名 Chapter Seven 兩行（中文頁沒有第三篇的篇名行）。英文各節分成「SECTION n」與節名兩個標題，和中文的一個節名配成一組。",
+    "ch07": "英文各節分成「SECTION n」與節名兩個標題，和中文的一個節名配成一組。雅科布的每英畝價值生產表：中文的表頭「每英亩的价值生产」單獨一段、表格另一段，英文表頭在表格內（中 20–21 ↔ 英 21）。",
+    "ch08": "英文各節分成「SECTION n」與節名兩個標題，和中文的一個節名配成一組。夏洛克的兩段台詞中文各分兩行成段（中 170–171、173–174）；工廠主宣稱要「使他們能夠得到較高的工資」那段引文，中英分段點不同（中 175–178 ↔ 英 188–189）。",
+    "ch10": "中文頁首「第十章」對英文的篇名 Part IV 與章名兩行（中文頁沒有第四篇的篇名行）。",
+    "ch12": "英文各節分成「SECTION n」與節名兩個標題，和中文的一個節名配成一組。中文節名是一般段落（不是標題標籤），照原樣。",
+    "ch13": "英文各節分成「SECTION n」與節名兩個標題，和中文的一個節名配成一組。工廠報告引文中文分段較細（中 144–146、147–149）。英文第 139–140 段是 1857/1861/1868 年棉紡織廠統計表及表頭，中文網頁沒有這個表，只有其後的文字總結（中 151）；英文第 189 段是格萊斯頓動議的穀物進出口表，中文寫「(见下表)」但網頁沒有表（英 189 單獨成列）。花邊業肺病率：中文逐年分五行（中 232–236），英文是一個表格（英 224）。中文把「服飾」生產兩段合為一段（中 257 ↔ 英 243–244）。",
+    "ch14": "中文頁首「第十四章」對英文的篇名 Part V 與章名兩行（中文頁沒有第五篇的篇名行）。",
+    "ch15": "英文各節分成「SECTION n」與節名兩個標題，和中文的一個節名配成一組。第3節：英文「From our present data ... we obtain the following laws:」之後的三條規律（英 26–28）和「We begin with the case in which the working-day is shortened.」（英 29），中文網頁沒有對應文字，英文單獨成列；中 22 ↔ 英 25（英文多出後半句），中文「1、在假定的條件下……」↔ 英 30。",
+    "ch16": "公式：英文的分數式是表格，前後說明文字分成數段（英 15–17、21–25），中文用「/」寫在一行。",
+    "ch17": "中文第六篇篇名行「第六篇　工资」對英文 Part VI。",
+    "ch18": "勞動價格公式：英文分成說明、表格式分數、後文三段（英 17–19），中文公式寫在段內；英文第 19 段含伯明翰業主與倫敦麪包房老板兩段引文，中文分成四段（中 13–16）。",
+    "ch20": "雷德格雷夫的報告：英文分三段（英 8–10），中文一段；紗錠統計表中英都是表格；「雷德格雷夫先生說：」中文另起一段。",
+    "ch21": "第七篇篇名：中文「资本的积累过程」加分隔線「————」兩段，對英文 Part VII；篇導言之後中文「第二十一章」對英文 Chapter Twenty-Three。",
+    "ch22": "英文各節分成「SECTION n」與節名兩個標題，和中文的一個節名配成一組（中文節名是一般段落）。第3節：英文把引文前後分成多段（艾金、馬爾薩斯、西尼耳「節欲」各段），中文合在一段內（中 59 ↔ 英 63–65、中 60 ↔ 英 66–68、中 64 ↔ 英 72–78）。第4節：「約·斯·穆勒說：」中文另起一段（中 69–70 ↔ 英 84）。",
+    "ch23": "英文各節分成「Section n」與節名兩個標題，和中文的一個節名配成一組（中文節名是一般段落）；第5節各小標題 (a)–(f) ↔ A.–F.。統計表：英文是表格的，中文有的寫成逐行文字（人口增長率、所得稅增長、出口額、比利時工人家庭預算、布萊得弗德住房表〔中文〈注〉內〕），其餘中文網頁沒有：所得稅 D 項分配表（英 97）、城市工人營養表（英 121）、三個村莊的表（英 188–190）、營養比較表（英 201）、碳氮消費表（英 208）、蘭格托弗特十二座房屋表（英 231）、肯寧頓房間尺寸表（英 234）、愛爾蘭表 A–E（英 257–258、260、262–263、266–272）、貧民習藝所伙食費表（英 281）、1864 年愛爾蘭農場表（英 304），這些英文表單獨成列或併入所在組。中文「2、伯克郡」寫在上一段末尾（中 201 ↔ 英 213–214）。中文把引文前的「某某說：」常另起一段。",
+    "ch24": "英文把本章分成第八篇的七章（第26–32章），中文是一章七節：中文章名對英文篇名 Part VIII，各節名對英文各章名。中文分段較細：引文（哈里遜、培根、汗特醫生等）和〔注〕常另起一段，英文在一段之內（如中 12–14 ↔ 英 13、中 15–22 ↔ 英 14、中 118–121 ↔ 英 92）。",
+    "ch25": "中文分段遠比英文細（引文多另起一段），按英文段落成組。中 1 是中文寫在正文中的〔注〕（英文是章名的註 [1]），單獨成列。",
+    "ded": "中文取自目錄頁左欄的扉頁：書名行「马克思／资本论／第一卷／资本的生产过程」英文題獻頁沒有對應（英文頁首的書名列是各頁共用的導覽，不收），單獨成列；「献给……」兩段對英文 DEDICATED 與題獻文字。",
+    "p1867": "中文署名與日期分兩段（sig），英文一段。",
+    "a1873": "中文署名與日期分兩段（sig），英文一段。",
+    "pfr1872": "中文署名與日期分兩段（sig），英文一段。",
+    "afr1875": "中文署名與日期分兩段（sig），英文一段。",
+    "p1883": "中文署名與日期分兩段（sig），英文一段。",
+    "p1886": "中文署名與日期分兩段（sig），英文一段。最後一段英文分兩段（英 8–9）。",
+    "p1890": "中文署名與日期分兩段（sig），英文一段。泰勒、布倫坦諾的引文中文另起一段（中 14–15 ↔ 英 14、中 18–20 ↔ 英 17）；愛琳娜·馬克思的答覆：英文把結尾引文另起一段（中 21 ↔ 英 18–19）。"
+  },
+  "remarks": {
+    "ch01": "本站收《资本论》第一卷全书：题献、各版序言和跋、七篇正文（第一至二十五章）。中文据《马克思恩格斯全集》第二十三卷（人民出版社1972年版，依德文第四版）；英文是1887年第一个英译本（穆尔、艾威林译，恩格斯校订），英文文库在注释中标出德文第四版的改动。从第四章起中英章节编号不同（中文依德文版共25章，英文33章），目录旁标出英文章号。中文注释分两组：[n] 是马克思原注，【n】是《全集》编者注；有些编者注只在马克思原注里被引用，正文没有标号，列在本节注释末尾。①等是中文版的说明，随文显示，英文没有对应。英文文库另有按德文第一版的第一章（commodity.htm）和第一版附录《价值形式》，中文网页没有对应文字，本站未收。",
+    "ch04": "英文版本篇分为三章，中文（依德文版）是一章三节：第1节“资本的总公式”＝英文第四章，第2节“总公式的矛盾”＝第五章，第3节“劳动力的买和卖”＝第六章。中文的篇名和章名都是“货币转化为资本”，与英文的篇名 Part II 对成一组。",
+    "ch09": "中文“我们不详细谈资本家和雇佣工人的关系在生产过程的进行中的变化……”一段，英文本没有对应文字，与上一段列在同一组。",
+    "ch03": "中文“作为商品流通的媒介，货币取得了流通手段的职能。”一句单独成段（“(b)货币的流通”之前），英文本没有对应文字，与上一段列在同一组。",
+    "ch15": "第3节“劳动生产力和劳动强度不变，工作日可变”：英文在 “It may be made either longer or shorter.” 之后还有 “From our present data … we obtain the following laws:”、三条规律 (1.)–(3.)，以及 “We begin with the case in which the working-day is shortened.” 一句，中文网页没有对应文字，英文单独列出。",
+    "ch24": "英文版把本章分成第八篇“所谓原始积累”的七章（第二十六至三十二章），中文（依德文版）是第七篇中的一章七节。中文的章名与英文的篇名 Part VIII 对成一组，各节名对英文各章名，目录旁标出英文章号。",
+    "ch25": "中文第一段〔注〕是写在正文中的说明（英文是章名上的注[1]）；中文分段比英文细得多，按英文段落成组。",
+    "ded": "中文取自中文马克思主义文库目录页左栏的扉页：书名四行（马克思／资本论／第一卷／资本的生产过程）英文题献页没有对应，单独列出；最后一段是中文网页说明所据版本的话。",
+    "p1867": "中文“序和跋”网页上，马克思的原注和《全集》编者注都用 [n] 标号，网页没有区分，本站也不分组。",
+    "a1873": "中文“序和跋”网页上，马克思的原注和《全集》编者注都用 [n] 标号，网页没有区分，本站也不分组。",
+    "p1883": "中文“序和跋”网页上，马克思的原注和《全集》编者注都用 [n] 标号，网页没有区分，本站也不分组。",
+    "p1886": "中文“序和跋”网页上，马克思的原注和《全集》编者注都用 [n] 标号，网页没有区分，本站也不分组。",
+    "p1890": "中文“序和跋”网页上，马克思的原注和《全集》编者注都用 [n] 标号，网页没有区分，本站也不分组。"
+  },
+  "notices": {
+    "ch10": "中文网页这一章没有注释：页面上没有注释文字，正文里也没有注号。本站不从别处补；英文的注释照常可点开。",
+    "ch11": "中文网页这一章没有注释：页面上没有注释文字，正文里也没有注号。本站不从别处补；英文的注释照常可点开。",
+    "ch12": "中文网页这一章没有注释：页面上没有注释文字，正文里也没有注号。本站不从别处补；英文的注释照常可点开。",
+    "ch13": "中文网页这一章没有注释：页面上没有注释文字，正文里也没有注号。本站不从别处补；英文的注释照常可点开。另外，英文第8节有两个统计表（格莱斯顿动议的谷物进出口表、1857—1868年棉纺织厂统计表），中文网页没有这两个表（谷物表处中文写“见下表”），英文的表单独列出。",
+    "ch14": "中文网页这一章没有注释：页面上没有注释文字，正文里也没有注号。本站不从别处补；英文的注释照常可点开。",
+    "ch15": "中文网页这一章没有注释：页面上没有注释文字，正文里也没有注号。本站不从别处补；英文的注释照常可点开。",
+    "ch16": "中文网页这一章没有注释：页面上没有注释文字，正文里也没有注号。本站不从别处补；英文的注释照常可点开。",
+    "ch21": "中文网页这一章没有注释：页面上没有注释文字，正文里也没有注号。本站不从别处补；英文的注释照常可点开。",
+    "ch22": "中文网页这一章没有注释：页面上没有注释文字，正文里也没有注号。本站不从别处补；英文的注释照常可点开。",
+    "ch23": "中文网页这一章没有注释：页面上没有注释文字，正文里也没有注号。本站不从别处补；英文的注释照常可点开。另外，英文的统计表有一部分中文写成逐行文字（人口增长率、所得税增长、出口额、比利时工人家庭预算等），其余中文网页没有，包括文中说“下表”“见C表”的地方：所得税D项分配表、城市工人营养表、三个村庄的表、两个营养比较表、兰格托弗特和肯宁顿的住房表、爱尔兰表A至E、贫民习艺所伙食费表、1864年爱尔兰农场表。这些英文表单独列出。",
+    "ch24": "中文网页这一章没有注释：页面上没有注释文字，正文里也没有注号。本站不从别处补；英文的注释照常可点开。",
+    "ch25": "中文网页这一章没有注释：页面上没有注释文字，正文里也没有注号。本站不从别处补；英文的注释照常可点开。"
+  },
+  "front": [
+    {
+      "key": "ded",
+      "zh_title": "题献",
+      "en_title": "Dedication",
+      "en": [
+        "dedicate"
+      ],
+      "zh_src": "https://www.marxists.org/chinese/marx/capital/index.htm"
+    },
+    {
+      "key": "p1867",
+      "zh_title": "第一版序言",
+      "en_title": "Preface to the First German Edition (1867)",
+      "en": [
+        "p1"
+      ],
+      "zh_src": "https://www.marxists.org/chinese/marx/capital/00.htm#1"
+    },
+    {
+      "key": "a1873",
+      "zh_title": "第二版跋",
+      "en_title": "Afterword to the Second German Edition (1873)",
+      "en": [
+        "p3"
+      ],
+      "zh_src": "https://www.marxists.org/chinese/marx/capital/00.htm#2"
+    },
+    {
+      "key": "pfr1872",
+      "zh_title": "法文版序言",
+      "en_title": "Preface to the French Edition (1872)",
+      "en": [
+        "p2"
+      ],
+      "zh_src": "https://www.marxists.org/chinese/marx/capital/00.htm#3"
+    },
+    {
+      "key": "afr1875",
+      "zh_title": "法文版跋",
+      "en_title": "Afterword to the French Edition (1875)",
+      "en": [
+        "p4"
+      ],
+      "zh_src": "https://www.marxists.org/chinese/marx/capital/00.htm#4"
+    },
+    {
+      "key": "p1883",
+      "zh_title": "第三版序言",
+      "en_title": "Preface to the Third German Edition (1883)",
+      "en": [
+        "p5"
+      ],
+      "zh_src": "https://www.marxists.org/chinese/marx/capital/00.htm#5"
+    },
+    {
+      "key": "p1886",
+      "zh_title": "英文版序言",
+      "en_title": "Preface to the English Edition (1886)",
+      "en": [
+        "p6"
+      ],
+      "zh_src": "https://www.marxists.org/chinese/marx/capital/00.htm#6"
+    },
+    {
+      "key": "p1890",
+      "zh_title": "第四版序言",
+      "en_title": "Preface to the Fourth German Edition (1890)",
+      "en": [
+        "p7"
+      ],
+      "zh_src": "https://www.marxists.org/chinese/marx/capital/00.htm#7"
+    }
+  ]
+}

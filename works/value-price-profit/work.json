@@ -1,0 +1,232 @@
+{
+  "slug": "value-price-profit",
+  "status": "published",
+  "adapter": "value_price_profit",
+  "title": {
+    "zh": "工资、价格和利润",
+    "en": "Value, Price and Profit"
+  },
+  "authors": {
+    "zh": "马克思",
+    "en": "Karl Marx"
+  },
+  "year": 1865,
+  "retrieved": "2026-11-26",
+  "sources": {
+    "zh": {
+      "label": "中文马克思主义文库（页面未注明译本出处；注明“写于1865年5月底—6月27日，原文是英文，1898年第一次以单行本形式在伦敦出版”）",
+      "url": "https://www.marxists.org/chinese/marx/marxist.org-chinese-marx-1865-5.htm",
+      "encoding": "gb18030",
+      "files": {
+        "zh_1865-5.htm": "https://www.marxists.org/chinese/marx/marxist.org-chinese-marx-1865-5.htm"
+      }
+    },
+    "en": {
+      "label": "Marxists Internet Archive: the English original as edited by Eleanor Marx Aveling (1898; chapter division and titles by Edward Aveling). CC BY-SA.",
+      "url": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/index.htm",
+      "encoding": "cp1252 (pages declare iso-8859-1)",
+      "files": {
+        "en_index.htm": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/index.htm",
+        "en_ch01.htm": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch01.htm",
+        "en_ch02.htm": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch02.htm",
+        "en_ch03.htm": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch03.htm"
+      }
+    }
+  },
+  "sections": [
+    {
+      "key": "s0",
+      "zh_anchor": "0",
+      "en_anchor": "c0",
+      "en_file": "en_ch01.htm",
+      "zh_title": "﹝引言﹞",
+      "en_title": "Preliminary"
+    },
+    {
+      "key": "s1",
+      "zh_anchor": "1",
+      "en_anchor": "c1",
+      "en_file": "en_ch01.htm",
+      "zh_title": "1．﹝生产和工资﹞",
+      "en_title": "I. Production and Wages"
+    },
+    {
+      "key": "s2",
+      "zh_anchor": "2",
+      "en_anchor": "c2",
+      "en_file": "en_ch01.htm",
+      "zh_title": "2．﹝生产、工资、利润﹞",
+      "en_title": "II. Production, Wages, Profits"
+    },
+    {
+      "key": "s3",
+      "zh_anchor": "3",
+      "en_anchor": "c3",
+      "en_file": "en_ch01.htm",
+      "zh_title": "3．﹝工资和通货﹞",
+      "en_title": "III. Wages and Currency"
+    },
+    {
+      "key": "s4",
+      "zh_anchor": "4",
+      "en_anchor": "c4",
+      "en_file": "en_ch01.htm",
+      "zh_title": "4．﹝供给和需求﹞",
+      "en_title": "IV. Supply and Demand"
+    },
+    {
+      "key": "s5",
+      "zh_anchor": "5",
+      "en_anchor": "c5",
+      "en_file": "en_ch01.htm",
+      "zh_title": "5．﹝工资和价格﹞",
+      "en_title": "V. Wages and Prices"
+    },
+    {
+      "key": "s6",
+      "zh_anchor": "6",
+      "en_anchor": "c6",
+      "en_file": "en_ch02.htm",
+      "zh_title": "6．﹝价值和劳动﹞",
+      "en_title": "VI. Value and Labour"
+    },
+    {
+      "key": "s7",
+      "zh_anchor": "7",
+      "en_anchor": "c7",
+      "en_file": "en_ch02.htm",
+      "zh_title": "7．劳动力",
+      "en_title": "VII. Labour Power"
+    },
+    {
+      "key": "s8",
+      "zh_anchor": "8",
+      "en_anchor": "c8",
+      "en_file": "en_ch02.htm",
+      "zh_title": "8．剩余价值的生产",
+      "en_title": "VIII. Production of Surplus Value"
+    },
+    {
+      "key": "s9",
+      "zh_anchor": "9",
+      "en_anchor": "c9",
+      "en_file": "en_ch02.htm",
+      "zh_title": "9．劳动的价值",
+      "en_title": "IX. Value of Labour"
+    },
+    {
+      "key": "s10",
+      "zh_anchor": "10",
+      "en_anchor": "c10",
+      "en_file": "en_ch02.htm",
+      "zh_title": "10．利润是按照商品的价值出卖商品获得的",
+      "en_title": "X. Profit is Made by Selling a Commodity at its Value"
+    },
+    {
+      "key": "s11",
+      "zh_anchor": "11",
+      "en_anchor": "c11",
+      "en_file": "en_ch02.htm",
+      "zh_title": "11．剩余价值分解成的各个部分",
+      "en_title": "XI. The Different Parts into which Surplus Value is Decomposed"
+    },
+    {
+      "key": "s12",
+      "zh_anchor": "12",
+      "en_anchor": "c12",
+      "en_file": "en_ch03.htm",
+      "zh_title": "12．利润、工资和价格的一般关系",
+      "en_title": "XII. General Relation of Profits, Wages, and Prices"
+    },
+    {
+      "key": "s13",
+      "zh_anchor": "13",
+      "en_anchor": "c13",
+      "en_file": "en_ch03.htm",
+      "zh_title": "13．争取提高工资或反对降低工资的一些最重要场合",
+      "en_title": "XIII. Main Cases of Attempts at Raising Wages or Resisting their Fall"
+    },
+    {
+      "key": "s14",
+      "zh_anchor": "14",
+      "en_anchor": "c14",
+      "en_file": "en_ch03.htm",
+      "zh_title": "14．资本和劳动的斗争及其结果",
+      "en_title": "XIV. The Struggle Between Capital and Labour and its Results"
+    }
+  ],
+  "anchors": {
+    "s0": [
+      [
+        [
+          0
+        ],
+        []
+      ],
+      [
+        [
+          3
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    ],
+    "s6": [
+      [
+        [
+          9,
+          10
+        ],
+        [
+          7
+        ]
+      ],
+      [
+        [
+          11
+        ],
+        [
+          8,
+          9
+        ]
+      ]
+    ],
+    "s14": [
+      [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    ]
+  },
+  "anchor_notes": {
+    "s0": "zh 0 is the title of the work (zh only); ﹝引言﹞ pairs with the en heading Preliminary; zh 4-5 (公民们！…) = en 1-2 (CITIZENS, / Before entering…).",
+    "s6": "zh 9-10 = en 7 and zh 11 = en 8-9 (matched by closing sentences); the automatic pass had shifted them by one paragraph.",
+    "s14": "zh 3-4 = en 3-4 as one group: the zh paragraph break comes two sentences later than the en (可是，我已经说过，这种限度有很大的伸缩性… ends zh 3 but opens en 4)."
+  },
+  "remarks": {
+    "s0": "这篇报告是马克思用英文写的，英文是原文，中文是译文。中文网页未注明译本出处。各节标题是1898年英文初版编者（爱德华·艾威林）所加；中文标题中的﹝﹞也表示编者所加。英文文库另有国际出版社1969年版的导言、艾威林1898年序言和马克思笔记本中的报告提纲（Notes for the Report），中文没有对应文字，本站未收。"
+  },
+  "known_differences": [
+    "en is Marx's English original (1898 edition, chapters divided and titled by Edward Aveling); zh is a translation, source not stated on the page.",
+    "Not included (en only, no zh counterpart, not part of the report): MIA introduction (International Publishers 1969), Aveling's preface, Marx's Notes for the Report (MECW 20).",
+    "zh has no notes; en ch01 has three MIA footnotes.",
+    "zh contents table at the top of the page is navigation; the zh title block (title, 马克思, date) is kept at the top of s0."
+  ]
+}

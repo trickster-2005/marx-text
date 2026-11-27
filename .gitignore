@@ -1,0 +1,8 @@
+build/
+__pycache__/
+*.pyc
+# raw/ holds full snapshots of the marxists.org source pages: kept locally only.
+# The hashes stay in the repo, so a re-download (pipeline/fetch.py) can be checked against them.
+raw/**
+!raw/*/
+!raw/*/SHA256SUMS

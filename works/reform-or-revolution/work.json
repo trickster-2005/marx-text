@@ -1,0 +1,833 @@
+{
+  "slug": "reform-or-revolution",
+  "status": "published",
+  "adapter": "paged",
+  "title": {
+    "zh": "社会改良还是革命？",
+    "en": "Reform or Revolution"
+  },
+  "authors": {
+    "zh": "罗莎·卢森堡",
+    "en": "Rosa Luxemburg"
+  },
+  "year": 1899,
+  "retrieved": "2026-11-26",
+  "sources": {
+    "zh": {
+      "label": "《卢森堡文选》上卷，人民出版社1984年（李宗禹译）；中文马克思主义文库“中马库重校版”：以1908年第二版为准，第二版删去的第一版文字以〔〕标出（据页面标注）",
+      "url": "https://www.marxists.org/chinese/rosa-luxemburg/1898/index.htm",
+      "encoding": "gb18030",
+      "files": {
+        "zh_index.htm": "https://www.marxists.org/chinese/rosa-luxemburg/1898/index.htm",
+        "zh_01.htm": "https://www.marxists.org/chinese/rosa-luxemburg/1898/01.htm",
+        "zh_02.htm": "https://www.marxists.org/chinese/rosa-luxemburg/1898/02.htm",
+        "zh_03.htm": "https://www.marxists.org/chinese/rosa-luxemburg/1898/03.htm",
+        "zh_04.htm": "https://www.marxists.org/chinese/rosa-luxemburg/1898/04.htm",
+        "zh_05.htm": "https://www.marxists.org/chinese/rosa-luxemburg/1898/05.htm",
+        "zh_06.htm": "https://www.marxists.org/chinese/rosa-luxemburg/1898/06.htm",
+        "zh_07.htm": "https://www.marxists.org/chinese/rosa-luxemburg/1898/07.htm",
+        "zh_08.htm": "https://www.marxists.org/chinese/rosa-luxemburg/1898/08.htm",
+        "zh_09.htm": "https://www.marxists.org/chinese/rosa-luxemburg/1898/09.htm",
+        "zh_10.htm": "https://www.marxists.org/chinese/rosa-luxemburg/1898/10.htm",
+        "zh_11.htm": "https://www.marxists.org/chinese/rosa-luxemburg/1898/11.htm",
+        "zh_12.htm": "https://www.marxists.org/chinese/rosa-luxemburg/1898/12.htm"
+      }
+    },
+    "en": {
+      "label": "Rosa Luxemburg Internet Archive: Social Reform or Revolution, translated by Integer, Militant Publications, London, 1986 (revised second edition, Leipzig, 1908, per index.htm). CC BY-SA.",
+      "url": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/index.htm",
+      "encoding": "check",
+      "files": {
+        "en_index.htm": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/index.htm",
+        "en_intro.htm": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/intro.htm",
+        "en_ch01.htm": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/ch01.htm",
+        "en_ch02.htm": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/ch02.htm",
+        "en_ch03.htm": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/ch03.htm",
+        "en_ch04.htm": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/ch04.htm",
+        "en_ch05.htm": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/ch05.htm",
+        "en_ch06.htm": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/ch06.htm",
+        "en_ch07.htm": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/ch07.htm",
+        "en_ch08.htm": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/ch08.htm",
+        "en_ch09.htm": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/ch09.htm",
+        "en_ch10.htm": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/ch10.htm",
+        "en_militia.htm": "https://www.marxists.org/archive/luxemburg/1899/02/26.htm"
+      }
+    }
+  },
+  "parts": [
+    {
+      "key": "第一部分",
+      "zh": "第一部分",
+      "en": "Part One"
+    },
+    {
+      "key": "第二部分",
+      "zh": "第二部分",
+      "en": "Part Two"
+    }
+  ],
+  "sections": [
+    {
+      "key": "intro",
+      "zh_file": "zh_01.htm",
+      "en_file": "en_intro.htm",
+      "zh_title": "引言",
+      "en_title": "Introduction"
+    },
+    {
+      "key": "p1s1",
+      "zh_file": "zh_02.htm",
+      "en_file": "en_ch01.htm",
+      "zh_title": "一　社会主义的方法",
+      "en_title": "The Opportunist Method",
+      "part": "第一部分"
+    },
+    {
+      "key": "p1s2",
+      "zh_file": "zh_03.htm",
+      "en_file": "en_ch02.htm",
+      "zh_title": "二　资本主义的适应",
+      "en_title": "The Adaptation of Capitalism",
+      "part": "第一部分"
+    },
+    {
+      "key": "p1s3",
+      "zh_file": "zh_04.htm",
+      "en_file": "en_ch03.htm",
+      "zh_title": "三　通过社会改良实行社会主义",
+      "en_title": "The Realisation of Socialism through Social Reforms",
+      "part": "第一部分"
+    },
+    {
+      "key": "p1s4",
+      "zh_file": "zh_05.htm",
+      "en_file": "en_ch04.htm",
+      "zh_title": "四　关税政策和军国主义",
+      "en_title": "Capitalism and the State",
+      "part": "第一部分"
+    },
+    {
+      "key": "p1s5",
+      "zh_file": "zh_06.htm",
+      "en_file": "en_ch05.htm",
+      "zh_title": "五　修正主义的实际结论和一般性质",
+      "en_title": "The Consequences of Social Reformism and General Nature of Reformism",
+      "part": "第一部分"
+    },
+    {
+      "key": "p2s1",
+      "zh_file": "zh_07.htm",
+      "en_file": "en_ch06.htm",
+      "zh_title": "一　经济发展和社会主义",
+      "en_title": "Economic Development and Socialism",
+      "part": "第二部分"
+    },
+    {
+      "key": "p2s2",
+      "zh_file": "zh_08.htm",
+      "en_file": "en_ch07.htm",
+      "zh_title": "二　工会、合作社和政治民主",
+      "en_title": "Co-operatives, Unions, Democracy",
+      "part": "第二部分"
+    },
+    {
+      "key": "p2s3",
+      "zh_file": "zh_09.htm",
+      "en_file": "en_ch08.htm",
+      "zh_title": "三　夺取政权",
+      "en_title": "Conquest of Political Power",
+      "part": "第二部分"
+    },
+    {
+      "key": "p2s4",
+      "zh_file": "zh_10.htm",
+      "en_file": "en_ch09.htm",
+      "zh_title": "四　崩溃",
+      "en_title": "Collapse",
+      "part": "第二部分"
+    },
+    {
+      "key": "p2s5",
+      "zh_file": "zh_11.htm",
+      "en_file": "en_ch10.htm",
+      "zh_title": "五　机会主义的理论和实践",
+      "en_title": "Opportunism in Theory and Practice",
+      "part": "第二部分"
+    },
+    {
+      "key": "app",
+      "zh_file": "zh_12.htm",
+      "en_file": "en_militia.htm",
+      "zh_title": "附录：民军和军国主义",
+      "en_title": "Militia and Militarism (1899)"
+    }
+  ],
+  "anchors": {
+    "intro": [
+      [
+        [
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      [
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      [
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      [
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      [
+        [
+          8
+        ],
+        [
+          9
+        ]
+      ],
+      [
+        [
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    ],
+    "p1s3": [
+      [
+        [
+          5
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      [
+        [
+          6
+        ],
+        [
+          9
+        ]
+      ],
+      [
+        [
+          7
+        ],
+        [
+          10
+        ]
+      ],
+      [
+        [
+          8
+        ],
+        [
+          11
+        ]
+      ],
+      [
+        [
+          9
+        ],
+        [
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          16
+        ]
+      ]
+    ],
+    "p1s5": [
+      [
+        [
+          1
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      [
+        [
+          4
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      [
+        [
+          5
+        ],
+        [
+          12
+        ]
+      ],
+      [
+        [
+          6
+        ],
+        [
+          13
+        ]
+      ],
+      [
+        [
+          7
+        ],
+        [
+          14,
+          15
+        ]
+      ]
+    ],
+    "p2s2": [
+      [
+        [
+          15
+        ],
+        [
+          20
+        ]
+      ],
+      [
+        [
+          16
+        ],
+        [
+          21
+        ]
+      ],
+      [
+        [
+          17
+        ],
+        []
+      ],
+      [
+        [
+          18
+        ],
+        [
+          22
+        ]
+      ],
+      [
+        [
+          19
+        ],
+        [
+          23
+        ]
+      ]
+    ],
+    "p2s3": [
+      [
+        [
+          31
+        ],
+        [
+          30
+        ]
+      ],
+      [
+        [
+          32
+        ],
+        [
+          31
+        ]
+      ],
+      [
+        [
+          33,
+          34
+        ],
+        [
+          32
+        ]
+      ]
+    ],
+    "p2s4": [
+      [
+        [
+          15
+        ],
+        [
+          15
+        ]
+      ],
+      [
+        [
+          16
+        ],
+        [
+          16
+        ]
+      ],
+      [
+        [
+          17
+        ],
+        []
+      ]
+    ],
+    "p2s5": [
+      [
+        [
+          16
+        ],
+        [
+          15
+        ]
+      ],
+      [
+        [
+          17
+        ],
+        []
+      ],
+      [
+        [
+          18
+        ],
+        []
+      ]
+    ],
+    "app": [
+      [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          5
+        ]
+      ],
+      [
+        [
+          2
+        ],
+        [
+          6
+        ]
+      ],
+      [
+        [
+          3
+        ],
+        [
+          7
+        ]
+      ],
+      [
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      [
+        [
+          5
+        ],
+        [
+          9
+        ]
+      ],
+      [
+        [
+          6
+        ],
+        [
+          10
+        ]
+      ],
+      [
+        [
+          7
+        ],
+        [
+          11
+        ]
+      ],
+      [
+        [
+          8
+        ],
+        [
+          12
+        ]
+      ],
+      [
+        [
+          9
+        ],
+        [
+          13
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          14
+        ]
+      ],
+      [
+        [
+          11
+        ],
+        [
+          15
+        ]
+      ],
+      [
+        [
+          12
+        ],
+        [
+          16
+        ]
+      ],
+      [
+        [
+          13
+        ],
+        [
+          17
+        ]
+      ],
+      [
+        [
+          14
+        ],
+        [
+          18
+        ]
+      ],
+      [
+        [
+          15
+        ],
+        [
+          19
+        ]
+      ],
+      [
+        [
+          16
+        ],
+        [
+          20
+        ]
+      ],
+      [
+        [
+          17
+        ],
+        [
+          21
+        ]
+      ],
+      [
+        [
+          18
+        ],
+        [
+          22
+        ]
+      ],
+      [
+        [
+          19
+        ],
+        [
+          23
+        ]
+      ],
+      [
+        [
+          20
+        ],
+        [
+          24
+        ]
+      ],
+      [
+        [
+          21
+        ],
+        [
+          25
+        ]
+      ],
+      [
+        [
+          22
+        ],
+        [
+          26
+        ]
+      ],
+      [
+        [
+          23
+        ],
+        [
+          27
+        ]
+      ],
+      [
+        [
+          24
+        ],
+        [
+          28
+        ]
+      ],
+      [
+        [
+          25
+        ],
+        [
+          29
+        ]
+      ],
+      [
+        [
+          26
+        ],
+        [
+          30
+        ]
+      ],
+      [
+        [
+          27
+        ],
+        [
+          31
+        ]
+      ],
+      [
+        [
+          28
+        ],
+        [
+          32
+        ]
+      ],
+      [
+        [
+          29
+        ],
+        [
+          33
+        ]
+      ],
+      [
+        [
+          30
+        ],
+        [
+          34
+        ]
+      ],
+      [
+        [
+          31
+        ],
+        [
+          35
+        ]
+      ],
+      [
+        [
+          32
+        ],
+        [
+          36
+        ]
+      ],
+      [
+        [
+          33
+        ],
+        [
+          37
+        ]
+      ],
+      [
+        [
+          34
+        ],
+        [
+          38
+        ]
+      ],
+      [
+        [
+          35
+        ],
+        [
+          39
+        ]
+      ],
+      [
+        [
+          36
+        ],
+        [
+          40
+        ]
+      ],
+      [
+        [
+          37
+        ],
+        [
+          41
+        ]
+      ],
+      [
+        [
+          38
+        ],
+        [
+          42
+        ]
+      ],
+      [
+        [
+          39
+        ],
+        [
+          43
+        ]
+      ],
+      [
+        [
+          40,
+          41,
+          42
+        ],
+        [
+          44
+        ]
+      ]
+    ]
+  },
+  "recon_notes": [
+    "EDITION: zh = 中马库重校版 based on the 1908 second edition; passages the 2nd edition deleted are kept in 〔〕, 2nd-edition additions merged silently (录入者注 on zh index). en Integer translation = 1908 second edition (index.htm). Verify on the text: zh 〔〕 passages should be absent from en.",
+    "zh appendix 民军和军国主义 (1899) = en MIA 1899/02/26.htm Militia and Militarism (separate article; check translation source).",
+    "en chapter 4 title \"Capitalism and the State\" vs zh 关税政策和军国主义 (check content)."
+  ],
+  "en_drop": {
+    "*": [
+      "Rosa Luxemburg Reform or Revolution"
+    ],
+    "p1s2": [
+      "Part One"
+    ],
+    "p1s3": [
+      "Part One"
+    ],
+    "p1s4": [
+      "Part One"
+    ],
+    "p1s5": [
+      "Part One"
+    ],
+    "p2s2": [
+      "Part Two"
+    ],
+    "p2s3": [
+      "Part Two"
+    ],
+    "p2s4": [
+      "Part Two"
+    ],
+    "p2s5": [
+      "Part Two"
+    ]
+  },
+  "anchor_notes": {
+    "intro": "The automatic pass was one paragraph off from zh 4. zh 10-12 are 1899-only lines in 〔〕 (date, note on the Leipziger Volkszeitung) and zh 13-14 the 出版者前言; the en has none of these.",
+    "p1s3": "From zh 5 the automatic pass was one paragraph off; zh 9 = en 12-15.",
+    "p1s5": "zh 1 = en 1-4; zh 2-3 = en 5-9 (paragraph breaks fall in different places, content checked complete); zh 4 = en 10-11.",
+    "p2s2": "zh 17 (※ ※ ※) has no en counterpart; zh 18 = en 22 (the automatic pass had paired the separator).",
+    "p2s3": "zh 32 = en 31; zh 33-34 = en 32 (zh 34 partly in 〔〕, first edition only).",
+    "p2s4": "zh 17 is entirely in 〔〕 (first edition only, absent from the 1908 text the en translates).",
+    "p2s5": "zh 17-18 are in 〔〕 (first edition only).",
+    "app": "The en (MIA) is an extract: it has parts I-III, paragraph for paragraph with the zh (zh 2-16 = en 6-20, zh 18-27 = en 22-31, zh 29-39 = en 33-43, the verse zh 40-42 = en 44). Schippel's letter (zh 43-54) and part IV (zh 55-70) are not in the extract and stay zh-only."
+  },
+  "remarks": {
+    "intro": "中英都以1908年第二版为准（英文为Integer据第二版的译本）。中文文库的“重校版”另外把第二版删去的1899年第一版文字保留在〔〕里，这些文字英文没有，所以中文栏中〔〕里的句子、段落在英文里找不到对应。本节末尾的署名日期、关于《莱比锡人民报》的说明（都在〔〕里）和《出版者前言》也只有中文。",
+    "p1s4": "本章标题：中文为「关税政策和军国主义」，英文译本作 “Capitalism and the State”，内容相同。",
+    "app": "附录《民军和军国主义》（1899年）：英文文库只有节录（[Extract]），收第一至三部分；席佩耳的来信和第四部分只有中文。"
+  },
+  "known_differences": [
+    "Same base: 1908 second edition (zh 重校版; en Integer). zh keeps first-edition passages deleted in 1908 in 〔〕; they have no en counterpart (checked: e.g. the Spanish-war example and Article 14 passages are absent from en).",
+    "intro: zh-only 1899 signature/date and Leipziger Volkszeitung note (in 〔〕) and the 出版者前言.",
+    "Appendix: en MIA 1899/02/26.htm is an extract (parts I-III); Schippel's letter and part IV are zh-only.",
+    "en running page headings (Rosa Luxemburg / Reform or Revolution, repeated Part One/Two) left out via en_drop.",
+    "en pages use numeric references &#133; &#145; (windows-1252 range); extract.render now maps &#128;-&#159; the way browsers do."
+  ]
+}

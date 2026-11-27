@@ -1,0 +1,356 @@
+{
+  "slug": "wage-labour-capital",
+  "status": "published",
+  "adapter": "wage_labour_capital",
+  "title": {
+    "zh": "雇佣劳动与资本",
+    "en": "Wage Labour and Capital"
+  },
+  "authors": {
+    "zh": "马克思",
+    "en": "Karl Marx"
+  },
+  "year": 1849,
+  "retrieved": "2026-11-26",
+  "sources": {
+    "zh": {
+      "label": "1891 年恩格斯校订版（含恩格斯写的 1891 年单行本导言），选自《马克思恩格斯全集》第 6 卷（据中文马克思主义文库页面标注）",
+      "url": "https://www.marxists.org/chinese/marx/mia-chinese-marx-184904.htm",
+      "encoding": "gb18030",
+      "files": {
+        "zh_184904.htm": "https://www.marxists.org/chinese/marx/mia-chinese-marx-184904.htm"
+      }
+    },
+    "en": {
+      "label": "Marxists Internet Archive. Source: Wage Labour and Capital, the original 1891 pamphlet; edited by Frederick Engels (as stated on index.htm). CC BY-SA.",
+      "url": "https://www.marxists.org/archive/marx/works/1847/wage-labour/index.htm",
+      "encoding": "cp1252 (pages declare iso-8859-1)",
+      "files": {
+        "en_index.htm": "https://www.marxists.org/archive/marx/works/1847/wage-labour/index.htm",
+        "en_intro.htm": "https://www.marxists.org/archive/marx/works/1847/wage-labour/intro.htm",
+        "en_ch01.htm": "https://www.marxists.org/archive/marx/works/1847/wage-labour/ch01.htm",
+        "en_ch02.htm": "https://www.marxists.org/archive/marx/works/1847/wage-labour/ch02.htm",
+        "en_ch03.htm": "https://www.marxists.org/archive/marx/works/1847/wage-labour/ch03.htm",
+        "en_ch04.htm": "https://www.marxists.org/archive/marx/works/1847/wage-labour/ch04.htm",
+        "en_ch05.htm": "https://www.marxists.org/archive/marx/works/1847/wage-labour/ch05.htm",
+        "en_ch06.htm": "https://www.marxists.org/archive/marx/works/1847/wage-labour/ch06.htm",
+        "en_ch07.htm": "https://www.marxists.org/archive/marx/works/1847/wage-labour/ch07.htm",
+        "en_ch08.htm": "https://www.marxists.org/archive/marx/works/1847/wage-labour/ch08.htm",
+        "en_ch09.htm": "https://www.marxists.org/archive/marx/works/1847/wage-labour/ch09.htm"
+      }
+    }
+  },
+  "anchors": {
+    "_comment": "Manually verified alignment anchors [zh paragraph indices, en paragraph indices] per section (0-based). Each was checked by reading both texts.",
+    "intro": [
+      [
+        [
+          17,
+          18
+        ],
+        [
+          17
+        ]
+      ],
+      [
+        [
+          19
+        ],
+        [
+          18,
+          19,
+          20
+        ]
+      ]
+    ],
+    "s1": [
+      [
+        [
+          0
+        ],
+        []
+      ],
+      [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          6
+        ],
+        [
+          3
+        ]
+      ],
+      [
+        [
+          7
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ]
+    ],
+    "s3": [
+      [
+        [
+          17
+        ],
+        [
+          18
+        ]
+      ],
+      [
+        [
+          18
+        ],
+        [
+          19
+        ]
+      ]
+    ],
+    "s4": [
+      [
+        [
+          9
+        ],
+        [
+          6
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          7
+        ]
+      ],
+      [
+        [
+          11
+        ],
+        [
+          8
+        ]
+      ],
+      [
+        [
+          12
+        ],
+        [
+          9
+        ]
+      ],
+      [
+        [
+          13
+        ],
+        [
+          10
+        ]
+      ],
+      [
+        [
+          14
+        ],
+        [
+          11
+        ]
+      ],
+      [
+        [
+          15
+        ],
+        []
+      ],
+      [
+        [
+          16
+        ],
+        []
+      ],
+      [
+        [
+          17
+        ],
+        [
+          19
+        ]
+      ]
+    ],
+    "s5": [
+      [
+        [
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      [
+        [
+          9
+        ],
+        [
+          9
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          10
+        ]
+      ],
+      [
+        [
+          11,
+          12,
+          13
+        ],
+        [
+          12
+        ]
+      ],
+      [
+        [
+          14
+        ],
+        [
+          13
+        ]
+      ],
+      [
+        [
+          21
+        ],
+        [
+          20,
+          21
+        ]
+      ],
+      [
+        [
+          22,
+          23
+        ],
+        [
+          22
+        ]
+      ]
+    ]
+  },
+  "recon_notes": [
+    "zh has two versions on the archive: mia-chinese-marx-1847-1849.htm (1849 newspaper text) and 184904.htm (1891 edition revised by Engels, with his introduction). MIA en includes Engels' 1891 introduction, so it pairs with 184904.htm.",
+    "zh divides the text into five newspaper installments (一-五); MIA en into nine topical pages (ch01-ch09) whose boundaries need not match."
+  ],
+  "sections": [
+    {
+      "key": "intro",
+      "zh_anchor": "0",
+      "zh_title": "恩格斯写的1891年单行本导言",
+      "en_title": "Introduction (Frederick Engels, 1891)",
+      "en_files": [
+        "en_intro.htm"
+      ]
+    },
+    {
+      "key": "s1",
+      "zh_anchor": "1",
+      "zh_title": "一",
+      "en_files": [
+        "en_ch01.htm",
+        "en_ch02.htm"
+      ]
+    },
+    {
+      "key": "s2",
+      "zh_anchor": "2",
+      "zh_title": "二",
+      "en_files": [
+        "en_ch03.htm",
+        "en_ch04.htm"
+      ]
+    },
+    {
+      "key": "s3",
+      "zh_anchor": "3",
+      "zh_title": "三",
+      "en_files": [
+        "en_ch05.htm",
+        "en_ch06.htm"
+      ]
+    },
+    {
+      "key": "s4",
+      "zh_anchor": "4",
+      "zh_title": "四",
+      "en_files": [
+        "en_ch06.htm",
+        "en_ch07.htm",
+        "en_ch08.htm"
+      ]
+    },
+    {
+      "key": "s5",
+      "zh_anchor": "5",
+      "zh_title": "五",
+      "en_files": [
+        "en_ch08.htm",
+        "en_ch09.htm"
+      ]
+    }
+  ],
+  "en_breaks": {
+    "s2": [
+      "en_ch03.htm",
+      ""
+    ],
+    "s3": [
+      "en_ch05.htm",
+      ""
+    ],
+    "s4": [
+      "en_ch06.htm",
+      "If capital grows, the mass of wage-labour grows"
+    ],
+    "s5": [
+      "en_ch08.htm",
+      "Growth of productive capital and rise of wages"
+    ]
+  },
+  "anchor_notes": {
+    "intro": "en 17 ends with the sentence that closes zh 18 (…出路的那个人就是卡尔•马克思 / …was Karl Marx); zh 19 = en 18-20 (en sets the Marx quotation as its own paragraph).",
+    "s1": "zh 0 is the title of the work (zh only); the installment number 一 is paired with the MIA page heading Preliminary. zh 7 (the three-part outline) = en 4-7, where en puts the three points on separate lines; the automatic pass had attached en 4 to zh 6.",
+    "s3": "The MIA page heading Relation of Wage-Labour to Capital (en 17) has no zh counterpart; zh 17 (the question) = en 18, zh 18 = en 19.",
+    "s4": "zh 9-14 = en 6-11 one to one. Here the zh main text keeps the 1849 wording and gives Engels' 1891 rewrite in footnote ① (zh 15-16, kind note); the en (1891 edition) prints that rewrite as en 12-18, which therefore stay en-only. zh 17 = en 19.",
+    "s5": "zh 8 = en 7-8; the MIA heading en 11 stands alone; zh 11-13 = en 12; zh 21 = en 20-21; zh 22-23 = en 22. The automatic pass had shifted these by one paragraph."
+  },
+  "notices": {
+    "intro": "中文网页上的尾注编号（如[163]）和大多数脚注编号（①②③）找不到对应的注释文字，只有少数脚注随文印在该段之后（以小字照原位置显示）。编号照原文保留，不另补注释。",
+    "s1": "中文网页上的尾注编号（如[163]）和大多数脚注编号（①②③）找不到对应的注释文字，只有少数脚注随文印在该段之后（以小字照原位置显示）。编号照原文保留，不另补注释。",
+    "s2": "中文网页上的尾注编号（如[163]）和大多数脚注编号（①②③）找不到对应的注释文字，只有少数脚注随文印在该段之后（以小字照原位置显示）。编号照原文保留，不另补注释。",
+    "s3": "中文网页上的尾注编号（如[163]）和大多数脚注编号（①②③）找不到对应的注释文字，只有少数脚注随文印在该段之后（以小字照原位置显示）。编号照原文保留，不另补注释。",
+    "s4": "中文网页上的尾注编号（如[163]）和大多数脚注编号（①②③）找不到对应的注释文字，只有少数脚注随文印在该段之后（以小字照原位置显示）。编号照原文保留，不另补注释。",
+    "s5": "中文网页上的尾注编号（如[163]）和大多数脚注编号（①②③）找不到对应的注释文字，只有少数脚注随文印在该段之后（以小字照原位置显示）。编号照原文保留，不另补注释。"
+  },
+  "remarks": {
+    "s4": "本节中文正文此处依1849年原文；恩格斯1891年改写的段落印在中文脚注①里（小字）。英文版依1891年版，所以对应那段脚注的英文段落在中文栏显示为「中文版无此段」。",
+    "s1": "英文 MIA 把全文按主题分成九页并加了小标题；中文按《新莱茵报》连载分成五篇。本站依中文的五篇分节，英文小标题作为英文独有的标题行保留。"
+  },
+  "known_differences": [
+    "zh follows the five Neue Rheinische Zeitung installments; MIA en is split into nine topic pages with headings added by MIA (kept as en-only heading rows).",
+    "zh endnote numbers [n] and most ①② footnote markers have no note text on the page; the 8 footnote paragraphs present (p.intr) are kept in place as kind note.",
+    "In s4 the zh main text keeps the 1849 wording, with Engels' 1891 rewrite in a footnote; en has the 1891 text in the body."
+  ]
+}

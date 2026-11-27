@@ -1,0 +1,223 @@
+[
+ {
+  "slug": "theses-on-feuerbach",
+  "title": {
+   "s": "关于费尔巴哈的提纲",
+   "t": "關於費爾巴哈的提綱",
+   "en": "Theses on Feuerbach"
+  },
+  "authors": {
+   "s": "马克思",
+   "t": "馬克思",
+   "en": "Karl Marx"
+  },
+  "year": 1845,
+  "sections": 2,
+  "rows": 64,
+  "gaps": 0
+ },
+ {
+  "slug": "principles-of-communism",
+  "title": {
+   "s": "共产主义原理",
+   "t": "共產主義原理",
+   "en": "The Principles of Communism"
+  },
+  "authors": {
+   "s": "恩格斯",
+   "t": "恩格斯",
+   "en": "Frederick Engels"
+  },
+  "year": 1847,
+  "sections": 1,
+  "rows": 102,
+  "gaps": 0
+ },
+ {
+  "slug": "communist-manifesto",
+  "title": {
+   "s": "共产党宣言",
+   "t": "共產黨宣言",
+   "en": "Manifesto of the Communist Party"
+  },
+  "authors": {
+   "s": "马克思 恩格斯",
+   "t": "馬克思 恩格斯",
+   "en": "Karl Marx, Frederick Engels"
+  },
+  "year": 1848,
+  "sections": 12,
+  "rows": 291,
+  "gaps": 0
+ },
+ {
+  "slug": "wage-labour-capital",
+  "title": {
+   "s": "雇佣劳动与资本",
+   "t": "僱傭勞動與資本",
+   "en": "Wage Labour and Capital"
+  },
+  "authors": {
+   "s": "马克思",
+   "t": "馬克思",
+   "en": "Karl Marx"
+  },
+  "year": 1849,
+  "sections": 6,
+  "rows": 174,
+  "gaps": 6
+ },
+ {
+  "slug": "eighteenth-brumaire",
+  "title": {
+   "s": "路易·波拿巴的雾月十八日",
+   "t": "路易·波拿巴的霧月十八日",
+   "en": "The Eighteenth Brumaire of Louis Bonaparte"
+  },
+  "authors": {
+   "s": "马克思",
+   "t": "馬克思",
+   "en": "Karl Marx"
+  },
+  "year": 1852,
+  "sections": 9,
+  "rows": 241,
+  "gaps": 0
+ },
+ {
+  "slug": "value-price-profit",
+  "title": {
+   "s": "工资、价格和利润",
+   "t": "工資、價格和利潤",
+   "en": "Value, Price and Profit"
+  },
+  "authors": {
+   "s": "马克思",
+   "t": "馬克思",
+   "en": "Karl Marx"
+  },
+  "year": 1865,
+  "sections": 15,
+  "rows": 151,
+  "gaps": 0
+ },
+ {
+  "slug": "capital-v1",
+  "title": {
+   "s": "资本论 第一卷",
+   "t": "資本論 第一卷",
+   "en": "Capital, Volume One"
+  },
+  "authors": {
+   "s": "马克思",
+   "t": "馬克思",
+   "en": "Karl Marx"
+  },
+  "year": 1867,
+  "sections": 33,
+  "rows": 1969,
+  "gaps": 12
+ },
+ {
+  "slug": "socialism-utopian-scientific",
+  "title": {
+   "s": "社会主义从空想到科学的发展",
+   "t": "社會主義從空想到科學的發展",
+   "en": "Socialism: Utopian and Scientific"
+  },
+  "authors": {
+   "s": "恩格斯",
+   "t": "恩格斯",
+   "en": "Frederick Engels"
+  },
+  "year": 1880,
+  "sections": 7,
+  "rows": 178,
+  "gaps": 0
+ },
+ {
+  "slug": "origin-of-the-family",
+  "title": {
+   "s": "家庭、私有制和国家的起源",
+   "t": "家庭、私有制和國家的起源",
+   "en": "The Origin of the Family, Private Property and the State"
+  },
+  "authors": {
+   "s": "恩格斯",
+   "t": "恩格斯",
+   "en": "Frederick Engels"
+  },
+  "year": 1884,
+  "sections": 11,
+  "rows": 397,
+  "gaps": 11
+ },
+ {
+  "slug": "capital-v2",
+  "title": {
+   "s": "资本论 第二卷",
+   "t": "資本論 第二卷",
+   "en": "Capital, Volume Two"
+  },
+  "authors": {
+   "s": "马克思",
+   "t": "馬克思",
+   "en": "Karl Marx"
+  },
+  "year": 1885,
+  "sections": 23,
+  "rows": 1910,
+  "gaps": 0
+ },
+ {
+  "slug": "reform-or-revolution",
+  "title": {
+   "s": "社会改良还是革命？",
+   "t": "社會改良還是革命？",
+   "en": "Reform or Revolution"
+  },
+  "authors": {
+   "s": "罗莎·卢森堡",
+   "t": "羅莎·盧森堡",
+   "en": "Rosa Luxemburg"
+  },
+  "year": 1899,
+  "sections": 12,
+  "rows": 293,
+  "gaps": 0
+ },
+ {
+  "slug": "self-determination",
+  "title": {
+   "s": "论民族自决权",
+   "t": "論民族自決權",
+   "en": "The Right of Nations to Self-Determination"
+  },
+  "authors": {
+   "s": "列宁",
+   "t": "列寧",
+   "en": "V. I. Lenin"
+  },
+  "year": 1914,
+  "sections": 10,
+  "rows": 297,
+  "gaps": 0
+ },
+ {
+  "slug": "imperialism",
+  "title": {
+   "s": "帝国主义是资本主义的最高阶段",
+   "t": "帝國主義是資本主義的最高階段",
+   "en": "Imperialism, the Highest Stage of Capitalism"
+  },
+  "authors": {
+   "s": "列宁",
+   "t": "列寧",
+   "en": "V. I. Lenin"
+  },
+  "year": 1916,
+  "sections": 12,
+  "rows": 356,
+  "gaps": 11
+ }
+]

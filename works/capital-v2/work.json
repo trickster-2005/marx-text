@@ -1,0 +1,1260 @@
+{
+  "slug": "capital-v2",
+  "status": "published",
+  "adapter": "capital_v2",
+  "title": {
+    "zh": "资本论 第二卷",
+    "en": "Capital, Volume Two"
+  },
+  "authors": {
+    "zh": "马克思",
+    "en": "Karl Marx"
+  },
+  "year": 1885,
+  "retrieved": "2026-11-27",
+  "sources": {
+    "zh": {
+      "label": "《马克思恩格斯全集》第二十四卷（中文马克思主义文库）",
+      "url": "https://www.marxists.org/chinese/marx/capital/marxist.org-chinese-marx-capital-vol2-01.htm",
+      "encoding": "gb18030",
+      "files": {
+        "zh_index.htm": "https://www.marxists.org/chinese/marx/capital/marxist.org-chinese-marx-capital-vol2-01.htm",
+        "zh_001.htm": "https://www.marxists.org/chinese/marx-engels/24/001.htm",
+        "zh_002.htm": "https://www.marxists.org/chinese/marx-engels/24/002.htm",
+        "zh_003.htm": "https://www.marxists.org/chinese/marx-engels/24/003.htm",
+        "zh_004.htm": "https://www.marxists.org/chinese/marx-engels/24/004.htm",
+        "zh_005.htm": "https://www.marxists.org/chinese/marx-engels/24/005.htm",
+        "zh_006.htm": "https://www.marxists.org/chinese/marx-engels/24/006.htm",
+        "zh_007.htm": "https://www.marxists.org/chinese/marx-engels/24/007.htm",
+        "zh_008.htm": "https://www.marxists.org/chinese/marx-engels/24/008.htm",
+        "zh_009.htm": "https://www.marxists.org/chinese/marx-engels/24/009.htm",
+        "zh_010.htm": "https://www.marxists.org/chinese/marx-engels/24/010.htm",
+        "zh_011.htm": "https://www.marxists.org/chinese/marx-engels/24/011.htm",
+        "zh_012.htm": "https://www.marxists.org/chinese/marx-engels/24/012.htm",
+        "zh_013.htm": "https://www.marxists.org/chinese/marx-engels/24/013.htm",
+        "zh_014.htm": "https://www.marxists.org/chinese/marx-engels/24/014.htm",
+        "zh_015.htm": "https://www.marxists.org/chinese/marx-engels/24/015.htm",
+        "zh_016.htm": "https://www.marxists.org/chinese/marx-engels/24/016.htm",
+        "zh_017.htm": "https://www.marxists.org/chinese/marx-engels/24/017.htm",
+        "zh_018.htm": "https://www.marxists.org/chinese/marx-engels/24/018.htm",
+        "zh_019.htm": "https://www.marxists.org/chinese/marx-engels/24/019.htm",
+        "zh_020.htm": "https://www.marxists.org/chinese/marx-engels/24/020.htm",
+        "zh_021.htm": "https://www.marxists.org/chinese/marx-engels/24/021.htm",
+        "zh_022.htm": "https://www.marxists.org/chinese/marx-engels/24/022.htm",
+        "zh_023.htm": "https://www.marxists.org/chinese/marx-engels/24/023.htm"
+      }
+    },
+    "en": {
+      "label": "Marxists Internet Archive: Progress Publishers, Moscow 1956, translated by I. Lasker (revised second edition of 1893; as stated on index.htm)",
+      "url": "https://www.marxists.org/archive/marx/works/1885-c2/index.htm",
+      "encoding": "(by page)",
+      "files": {
+        "en_index.htm": "https://www.marxists.org/archive/marx/works/1885-c2/index.htm",
+        "en_ch00.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch00.htm",
+        "en_ch01.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch01.htm",
+        "en_ch02.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch02.htm",
+        "en_ch03.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch03.htm",
+        "en_ch04.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch04.htm",
+        "en_ch05.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch05.htm",
+        "en_ch06.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch06.htm",
+        "en_ch07.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch07.htm",
+        "en_ch08.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch08.htm",
+        "en_ch09.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch09.htm",
+        "en_ch10.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch10.htm",
+        "en_ch11.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch11.htm",
+        "en_ch12.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch12.htm",
+        "en_ch13.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch13.htm",
+        "en_ch14.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch14.htm",
+        "en_ch15.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch15.htm",
+        "en_ch16.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch16.htm",
+        "en_ch17.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch17.htm",
+        "en_ch18.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch18.htm",
+        "en_ch19.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch19.htm",
+        "en_ch20_01.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch20_01.htm",
+        "en_ch20_02.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch20_02.htm",
+        "en_ch20_03.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch20_03.htm",
+        "en_ch20_04.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch20_04.htm",
+        "en_ch21_01.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch21_01.htm",
+        "en_ch21_02.htm": "https://www.marxists.org/archive/marx/works/1885-c2/ch21_02.htm"
+      }
+    }
+  },
+  "assets": {
+    "en_img/header.gif": "https://www.marxists.org/archive/marx/works/1885-c2/header.gif",
+    "en_img/36-069.jpg": "https://www.marxists.org/archive/marx/works/1885-c2/36-069.jpg",
+    "en_img/lmp.gif": "https://www.marxists.org/archive/marx/works/1885-c2/lmp.gif",
+    "en_img/36-070.jpg": "https://www.marxists.org/archive/marx/works/1885-c2/36-070.jpg",
+    "en_img/36-081.jpg": "https://www.marxists.org/archive/marx/works/1885-c2/36-081.jpg",
+    "en_img/36-092.jpg": "https://www.marxists.org/archive/marx/works/1885-c2/36-092.jpg",
+    "en_img/36-101.jpg": "https://www.marxists.org/archive/marx/works/1885-c2/36-101.jpg",
+    "en_img/36-118.jpg": "https://www.marxists.org/archive/marx/works/1885-c2/36-118.jpg",
+    "en_img/36-391.jpg": "https://www.marxists.org/archive/marx/works/1885-c2/36-391.jpg",
+    "en_img/36-463.jpg": "https://www.marxists.org/archive/marx/works/1885-c2/36-463.jpg",
+    "zh_img/003-3.jpg": "https://www.marxists.org/chinese/marx-engels/24/003-3.jpg",
+    "zh_img/003-2.jpg": "https://www.marxists.org/chinese/marx-engels/24/003-2.jpg",
+    "zh_img/003-1.jpg": "https://www.marxists.org/chinese/marx-engels/24/003-1.jpg",
+    "zh_img/004-1.jpg": "https://www.marxists.org/chinese/marx-engels/24/004-1.jpg",
+    "zh_img/004-2.jpg": "https://www.marxists.org/chinese/marx-engels/24/004-2.jpg",
+    "zh_img/004-3.jpg": "https://www.marxists.org/chinese/marx-engels/24/004-3.jpg",
+    "zh_img/004-4.jpg": "https://www.marxists.org/chinese/marx-engels/24/004-4.jpg",
+    "zh_img/005-1.jpg": "https://www.marxists.org/chinese/marx-engels/24/005-1.jpg",
+    "zh_img/006-2.jpg": "https://www.marxists.org/chinese/marx-engels/24/006-2.jpg",
+    "zh_img/022-1.jpg": "https://www.marxists.org/chinese/marx-engels/24/022-1.jpg",
+    "zh_img/022-2.jpg": "https://www.marxists.org/chinese/marx-engels/24/022-2.jpg",
+    "zh_img/022-3.jpg": "https://www.marxists.org/chinese/marx-engels/24/022-3.jpg",
+    "zh_img/022-4.jpg": "https://www.marxists.org/chinese/marx-engels/24/022-4.jpg"
+  },
+  "sections": [
+    {
+      "key": "p1885",
+      "zh": "zh_001.htm",
+      "en": [
+        "en_ch00.htm#1885"
+      ],
+      "zh_title": "序言",
+      "en_title": "Preface to the First Edition",
+      "part": "p0"
+    },
+    {
+      "key": "p1893",
+      "zh": "zh_002.htm",
+      "en": [
+        "en_ch00.htm#1893"
+      ],
+      "zh_title": "第二版序言",
+      "en_title": "Preface to the Second Edition",
+      "part": "p0"
+    },
+    {
+      "key": "ch01",
+      "zh": "zh_003.htm",
+      "en": [
+        "en_ch01.htm"
+      ],
+      "zh_title": "第一章　货币资本的循环",
+      "en_title": "Chapter 1: The Circuit of Money Capital",
+      "part": "p1"
+    },
+    {
+      "key": "ch02",
+      "zh": "zh_004.htm",
+      "en": [
+        "en_ch02.htm"
+      ],
+      "zh_title": "第二章　生产资本的循环",
+      "en_title": "Chapter 2: The Circuit of Productive Capital",
+      "part": "p1"
+    },
+    {
+      "key": "ch03",
+      "zh": "zh_005.htm",
+      "en": [
+        "en_ch03.htm"
+      ],
+      "zh_title": "第三章　商品资本的循环",
+      "en_title": "Chapter 3: The Circuit of Commodity-Capital",
+      "part": "p1"
+    },
+    {
+      "key": "ch04",
+      "zh": "zh_006.htm",
+      "en": [
+        "en_ch04.htm"
+      ],
+      "zh_title": "第四章　循环过程的三个公式",
+      "en_title": "Chapter 4: The Three Formulas of the Circuit",
+      "part": "p1"
+    },
+    {
+      "key": "ch05",
+      "zh": "zh_007.htm",
+      "en": [
+        "en_ch05.htm"
+      ],
+      "zh_title": "第五章　流通时间",
+      "en_title": "Chapter 5: The Time of Circulation",
+      "part": "p1"
+    },
+    {
+      "key": "ch06",
+      "zh": "zh_008.htm",
+      "en": [
+        "en_ch06.htm"
+      ],
+      "zh_title": "第六章　流通费用",
+      "en_title": "Chapter 6: The Costs of Circulation",
+      "part": "p1"
+    },
+    {
+      "key": "ch07",
+      "zh": "zh_009.htm",
+      "en": [
+        "en_ch07.htm"
+      ],
+      "zh_title": "第七章　周转时间和周转次数",
+      "en_title": "Chapter 7: The Turnover Time and the Number of Turnovers",
+      "part": "p2"
+    },
+    {
+      "key": "ch08",
+      "zh": "zh_010.htm",
+      "en": [
+        "en_ch08.htm"
+      ],
+      "zh_title": "第八章　固定资本和流动资本",
+      "en_title": "Chapter 8: Fixed Capital and Circulating Capital",
+      "part": "p2"
+    },
+    {
+      "key": "ch09",
+      "zh": "zh_011.htm",
+      "en": [
+        "en_ch09.htm"
+      ],
+      "zh_title": "第九章　预付资本的总周转。周转的周期",
+      "en_title": "Chapter 9: The Aggregate Turnover of Advanced Capital, Cycles of Turnover",
+      "part": "p2"
+    },
+    {
+      "key": "ch10",
+      "zh": "zh_012.htm",
+      "en": [
+        "en_ch10.htm"
+      ],
+      "zh_title": "第十章　关于固定资本和流动资本的理论。重农学派和亚当·斯密",
+      "en_title": "Chapter 10: Theories of Fixed and Circulating Capital. The Physiocrats and Adam Smith",
+      "part": "p2"
+    },
+    {
+      "key": "ch11",
+      "zh": "zh_013.htm",
+      "en": [
+        "en_ch11.htm"
+      ],
+      "zh_title": "第十一章　关于固定资本和流动资本的理论。李嘉图",
+      "en_title": "Chapter 11: Theories of Fixed and Circulating Capital. Ricardo",
+      "part": "p2"
+    },
+    {
+      "key": "ch12",
+      "zh": "zh_014.htm",
+      "en": [
+        "en_ch12.htm"
+      ],
+      "zh_title": "第十二章　劳动期间",
+      "en_title": "Chapter 12: The Working Period",
+      "part": "p2"
+    },
+    {
+      "key": "ch13",
+      "zh": "zh_015.htm",
+      "en": [
+        "en_ch13.htm"
+      ],
+      "zh_title": "第十三章　生产时间",
+      "en_title": "Chapter 13: The Time of Production",
+      "part": "p2"
+    },
+    {
+      "key": "ch14",
+      "zh": "zh_016.htm",
+      "en": [
+        "en_ch14.htm"
+      ],
+      "zh_title": "第十四章　流通时间",
+      "en_title": "Chapter 14: The Time of Circulation",
+      "part": "p2"
+    },
+    {
+      "key": "ch15",
+      "zh": "zh_017.htm",
+      "en": [
+        "en_ch15.htm"
+      ],
+      "zh_title": "第十五章　周转时间对预付资本量的影响",
+      "en_title": "Chapter 15: Effect of the Time of Turnover on the Magnitude of Advanced Capital",
+      "part": "p2"
+    },
+    {
+      "key": "ch16",
+      "zh": "zh_018.htm",
+      "en": [
+        "en_ch16.htm"
+      ],
+      "zh_title": "第十六章　可变资本的周转",
+      "en_title": "Chapter 16: The Turnover of Variable Capital",
+      "part": "p2"
+    },
+    {
+      "key": "ch17",
+      "zh": "zh_019.htm",
+      "en": [
+        "en_ch17.htm"
+      ],
+      "zh_title": "第十七章　剩余价值的流通",
+      "en_title": "Chapter 17: The Circulation of Surplus Value",
+      "part": "p2"
+    },
+    {
+      "key": "ch18",
+      "zh": "zh_020.htm",
+      "en": [
+        "en_ch18.htm"
+      ],
+      "zh_title": "第十八章　导言",
+      "en_title": "Chapter 18: Introduction",
+      "part": "p3"
+    },
+    {
+      "key": "ch19",
+      "zh": "zh_021.htm",
+      "en": [
+        "en_ch19.htm"
+      ],
+      "zh_title": "第十九章　前人对这个问题的阐述",
+      "en_title": "Chapter 19: Former Presentations of the Subject",
+      "part": "p3"
+    },
+    {
+      "key": "ch20",
+      "zh": "zh_022.htm",
+      "en": [
+        "en_ch20_01.htm",
+        "en_ch20_02.htm",
+        "en_ch20_03.htm",
+        "en_ch20_04.htm"
+      ],
+      "zh_title": "第二十章　简单再生产",
+      "en_title": "Chapter 20: Simple Reproduction",
+      "part": "p3"
+    },
+    {
+      "key": "ch21",
+      "zh": "zh_023.htm",
+      "en": [
+        "en_ch21_01.htm",
+        "en_ch21_02.htm"
+      ],
+      "zh_title": "第二十一章　积累和扩大再生产",
+      "en_title": "Chapter 21: Accumulation and Reproduction on an Extended Scale",
+      "part": "p3"
+    }
+  ],
+  "parts": [
+    {
+      "key": "p0",
+      "zh": "序言",
+      "en": "Prefaces"
+    },
+    {
+      "key": "p1",
+      "zh": "第一篇　资本形态变化及其循环",
+      "en": "Part One: The Metamorphoses of Capital and their Circuits"
+    },
+    {
+      "key": "p2",
+      "zh": "第二篇　资本周转",
+      "en": "Part Two: The Turnover of Capital"
+    },
+    {
+      "key": "p3",
+      "zh": "第三篇　社会总资本的再生产和流通",
+      "en": "Part Three: The Reproduction and Circulation of the Aggregate Social Capital"
+    }
+  ],
+  "anchors": {
+    "p1885": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      [
+        [
+          7
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      [
+        [
+          69
+        ],
+        [
+          76
+        ]
+      ],
+      [
+        [
+          70,
+          71
+        ],
+        [
+          77
+        ]
+      ]
+    ],
+    "p1893": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        []
+      ],
+      [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          4,
+          5
+        ],
+        [
+          3
+        ]
+      ]
+    ],
+    "ch02": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      [
+        [
+          40
+        ],
+        [
+          41
+        ]
+      ],
+      [
+        [
+          69
+        ],
+        [
+          70
+        ]
+      ]
+    ],
+    "ch03": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          20
+        ],
+        [
+          21,
+          22
+        ]
+      ],
+      [
+        [
+          21
+        ],
+        [
+          23,
+          24,
+          25,
+          26,
+          27
+        ]
+      ],
+      [
+        [
+          22
+        ],
+        [
+          28,
+          29,
+          30
+        ]
+      ],
+      [
+        [
+          35
+        ],
+        [
+          43
+        ]
+      ]
+    ],
+    "ch04": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          40
+        ],
+        [
+          41
+        ]
+      ]
+    ],
+    "ch15": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          34
+        ],
+        [
+          35
+        ]
+      ],
+      [
+        [
+          35
+        ],
+        [
+          36
+        ]
+      ],
+      [
+        [
+          36
+        ],
+        [
+          37
+        ]
+      ],
+      [
+        [
+          37,
+          38,
+          39
+        ],
+        [
+          38
+        ]
+      ],
+      [
+        [
+          40,
+          41
+        ],
+        [
+          39
+        ]
+      ],
+      [
+        [
+          42
+        ],
+        [
+          40
+        ]
+      ],
+      [
+        [
+          55
+        ],
+        [
+          53
+        ]
+      ],
+      [
+        [
+          56
+        ],
+        [
+          54
+        ]
+      ],
+      [
+        [
+          57
+        ],
+        [
+          55
+        ]
+      ],
+      [
+        [
+          58,
+          59,
+          60
+        ],
+        [
+          56
+        ]
+      ],
+      [
+        [
+          61,
+          62
+        ],
+        [
+          57
+        ]
+      ],
+      [
+        [
+          63
+        ],
+        [
+          58
+        ]
+      ],
+      [
+        [
+          64
+        ],
+        [
+          59
+        ]
+      ],
+      [
+        [
+          65
+        ],
+        [
+          60
+        ]
+      ],
+      [
+        [
+          66
+        ],
+        [
+          61
+        ]
+      ],
+      [
+        [
+          67
+        ],
+        [
+          62,
+          63
+        ]
+      ],
+      [
+        [
+          68,
+          69
+        ],
+        [
+          64,
+          65
+        ]
+      ],
+      [
+        [
+          70,
+          71,
+          72
+        ],
+        [
+          66
+        ]
+      ],
+      [
+        [
+          73,
+          74
+        ],
+        [
+          67,
+          68
+        ]
+      ],
+      [
+        [
+          75,
+          76,
+          77
+        ],
+        [
+          69
+        ]
+      ],
+      [
+        [
+          78,
+          79
+        ],
+        [
+          70
+        ]
+      ],
+      [
+        [
+          80
+        ],
+        [
+          71
+        ]
+      ],
+      [
+        [
+          81
+        ],
+        [
+          72
+        ]
+      ],
+      [
+        [
+          82
+        ],
+        [
+          73,
+          74
+        ]
+      ],
+      [
+        [
+          83,
+          84
+        ],
+        [
+          75,
+          76,
+          77
+        ]
+      ],
+      [
+        [
+          85,
+          86,
+          87
+        ],
+        [
+          78
+        ]
+      ],
+      [
+        [
+          88
+        ],
+        [
+          79
+        ]
+      ],
+      [
+        [
+          89
+        ],
+        [
+          80
+        ]
+      ],
+      [
+        [
+          94
+        ],
+        [
+          85
+        ]
+      ],
+      [
+        [
+          95
+        ],
+        [
+          86
+        ]
+      ],
+      [
+        [
+          96,
+          97,
+          98
+        ],
+        [
+          87
+        ]
+      ],
+      [
+        [
+          99,
+          100
+        ],
+        [
+          88
+        ]
+      ],
+      [
+        [
+          101,
+          102
+        ],
+        [
+          89
+        ]
+      ],
+      [
+        [
+          103
+        ],
+        [
+          90,
+          91
+        ]
+      ],
+      [
+        [
+          104
+        ],
+        [
+          92
+        ]
+      ],
+      [
+        [
+          105
+        ],
+        [
+          93
+        ]
+      ],
+      [
+        [
+          106,
+          107,
+          108
+        ],
+        [
+          94
+        ]
+      ],
+      [
+        [
+          109,
+          110
+        ],
+        [
+          95
+        ]
+      ],
+      [
+        [
+          111,
+          112
+        ],
+        [
+          96
+        ]
+      ],
+      [
+        [
+          113
+        ],
+        [
+          97
+        ]
+      ]
+    ],
+    "ch20": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          62,
+          63,
+          64
+        ],
+        [
+          58
+        ]
+      ],
+      [
+        [
+          65
+        ],
+        [
+          59
+        ]
+      ],
+      [
+        [
+          66,
+          67,
+          68
+        ],
+        [
+          60
+        ]
+      ],
+      [
+        [
+          69
+        ],
+        [
+          61
+        ]
+      ],
+      [
+        [
+          70,
+          71
+        ],
+        [
+          62
+        ]
+      ],
+      [
+        [
+          72
+        ],
+        [
+          63
+        ]
+      ],
+      [
+        [
+          73
+        ],
+        [
+          64
+        ]
+      ],
+      [
+        [
+          241
+        ],
+        [
+          232
+        ]
+      ],
+      [
+        [
+          242
+        ],
+        [
+          233
+        ]
+      ],
+      [
+        [
+          243,
+          244,
+          245
+        ],
+        [
+          234
+        ]
+      ],
+      [
+        [
+          246
+        ],
+        [
+          235,
+          236
+        ]
+      ],
+      [
+        [
+          344
+        ],
+        [
+          332
+        ]
+      ]
+    ],
+    "ch21": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          99
+        ],
+        [
+          95
+        ]
+      ],
+      [
+        [
+          100,
+          101,
+          102,
+          103
+        ],
+        [
+          96
+        ]
+      ],
+      [
+        [
+          104
+        ],
+        [
+          97
+        ]
+      ],
+      [
+        [
+          148
+        ],
+        [
+          139,
+          140
+        ]
+      ],
+      [
+        [
+          149,
+          150,
+          151,
+          152
+        ],
+        [
+          141
+        ]
+      ],
+      [
+        [
+          153
+        ],
+        [
+          142
+        ]
+      ],
+      [
+        [
+          154
+        ],
+        [
+          143
+        ]
+      ],
+      [
+        [
+          155,
+          156
+        ],
+        [
+          144
+        ]
+      ],
+      [
+        [
+          157
+        ],
+        [
+          145
+        ]
+      ],
+      [
+        [
+          158,
+          159
+        ],
+        [
+          146
+        ]
+      ],
+      [
+        [
+          160
+        ],
+        [
+          147
+        ]
+      ],
+      [
+        [
+          161,
+          162,
+          163
+        ],
+        [
+          148
+        ]
+      ],
+      [
+        [
+          164
+        ],
+        [
+          149
+        ]
+      ],
+      [
+        [
+          165
+        ],
+        [
+          150
+        ]
+      ],
+      [
+        [
+          166,
+          167
+        ],
+        [
+          151
+        ]
+      ],
+      [
+        [
+          168
+        ],
+        [
+          152
+        ]
+      ],
+      [
+        [
+          169
+        ],
+        [
+          153
+        ]
+      ],
+      [
+        [
+          170
+        ],
+        [
+          154
+        ]
+      ],
+      [
+        [
+          171
+        ],
+        [
+          155
+        ]
+      ],
+      [
+        [
+          172
+        ],
+        [
+          156,
+          157
+        ]
+      ],
+      [
+        [
+          173
+        ],
+        [
+          158
+        ]
+      ],
+      [
+        [
+          174
+        ],
+        [
+          159
+        ]
+      ],
+      [
+        [
+          175
+        ],
+        [
+          160
+        ]
+      ],
+      [
+        [
+          176
+        ],
+        [
+          161
+        ]
+      ]
+    ]
+  },
+  "anchor_notes": {
+    "p1885": "中文署名與日期分兩段，英文一段。",
+    "p1893": "中文〔注：本卷中凡是四角括號［］內的話都是德文版編者加的〕是中文版譯者注，英文沒有，單獨成列；中文署名與日期分兩段。署名之後的「為了便於查閱，這裡把所有採自第Ⅱ—Ⅷ稿的地方，簡單綜合如下」及各篇各章的手稿出處清單（中 6–21），英文版沒有，單獨成列。",
+    "ch02": "公式圖片：中英各一張，自動對齊無法配對（沒有文字長度），以錨點配成一組。",
+    "ch03": "公式圖片：中英各一張，自動對齊無法配對（沒有文字長度），以錨點配成一組。一萬磅紗的價值構成：中文一段列出不變資本、可變資本、剩餘價值和合計，英文分五段（英 23–27）。",
+    "ch04": "公式圖片：中英各一張，自動對齊無法配對（沒有文字長度），以錨點配成一組。",
+    "ch15": "周轉表Ⅰ–Ⅳ：中文表名（第Ⅰ表等）、各資本名（資本Ⅰ、資本Ⅱ…）各自一段，再接表格；英文把表名與資本名寫在表格內。以錨點把表名＋資本名＋表格配成一組，表前表後的說明段落一一對應。第Ⅱ節的週轉時程（第1—9週……）：中文把「第二個周轉期間：……」接在上一行末尾，英文另起一行，所以按時程分塊成組（中 67–89 ↔ 英 62–80）。",
+    "ch20": "第Ⅳ節的實現公式：中文把公式拆成多行（中 65–68），英文是兩個表格行；中文把「我們對a和b的實現……」另起一段（中 62–64 ↔ 英 58）；IIa、IIb 兩行中文分兩段（中 70–71 ↔ 英 62）。第Ⅺ節 2000c 的分解，中文三行、英文一段（中 243–245 ↔ 英 234）；c、v、m 的加總英文分兩段（中 246 ↔ 英 235–236）。第Ⅻ節金產量一段兩邊單獨成列，以錨點配對（中 344 ↔ 英 332）。",
+    "ch21": "第Ⅲ節的公式：中文每個部類一行，再加橫線與合計，英文把整組公式排成一段（如中 100–103 ↔ 英 96、中 149–152 ↔ 英 141、中 161–163 ↔ 英 148）；中文的（Ａ）（Ｂ）小標題英文沒有，單獨成列。"
+  },
+  "remarks": {
+    "p1885": "中文据《马克思恩格斯全集》第二十四卷（中文马克思主义文库），英文是 Progress Publishers 1956 年版（I. Lasker 译，据恩格斯 1893 年第二版）。中英章节编号相同。恩格斯、马克思在正文中关于手稿出处等的说明，中文用绿色的［注：……］排在正文里，英文多为页末注。中文的［n］是《全集》编者注（网页上是不带链接的数字，本站做成可点开的注号，文字不变）。两边网页上以图片呈现的公式，本站照样显示图片。",
+    "p1893": "中文第二版序言前的［注：本卷中凡是四角括号［］内的话都是德文版编者加的］是中文版译者注；署名后“为了便于查阅……”起各篇各章采自哪一份手稿的清单，英文版没有，单独列出。",
+    "ch04": "英文有两个小标题“Natural, Money and Credit Economy”“The Meeting of Demand and Supply”；中文网页正文没有这两个标题（只出现在页首目录里）。",
+    "ch21": "中文的“（Ａ）简单再生产的公式”“（Ｂ）规模扩大的再生产的开端公式”两个小标题英文没有；第Ⅲ节的公式中文每个部类一行，英文一组公式排成一段，按组对照。"
+  }
+}

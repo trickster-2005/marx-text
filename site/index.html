@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>马克思主义文库 · 中英段落对照</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Noto+Serif+TC:wght@400;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<script>try{const t=JSON.parse(localStorage.getItem('mp-prefs')||'{}').theme;if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+/* the shelf: same paper, ink and quiet slate accent as the reader; each work is a plain book card */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#161615);--ink:light-dark(#222120,#e4e1dc);--mut:light-dark(#6f6b65,#9d988f);--rule:light-dark(#e5e2dc,#2e2c2a);--acc:light-dark(#3e5f78,#9bb6cb);--card:light-dark(#fff,#1e1d1b);--warnb:light-dark(#9a6b1f,#c9a05a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI","Noto Sans TC","PingFang TC",sans-serif}
+.zhf{font-family:"Noto Serif SC","Songti SC","SimSun",serif}
+body.trad .zhf{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif}
+.enf{font-family:"Source Serif 4",Georgia,"Times New Roman",serif}
+a{color:var(--acc)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.top{display:flex;justify-content:flex-end;gap:8px;padding:10px max(16px,4vw)}
+.tg{border:1px solid var(--rule);border-radius:8px;background:none;min-height:38px;padding:0 12px;cursor:pointer}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:none;padding:0 12px;min-height:38px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--rule)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+header{padding:clamp(28px,6vw,72px) max(16px,4vw) clamp(20px,3vw,36px);max-width:1180px;margin:0 auto}
+header h1{margin:0;font-size:clamp(34px,5.4vw,60px);line-height:1.1;letter-spacing:-.01em}
+header h1 span{color:var(--mut);font-weight:400}
+header p{margin:14px 0 0;color:var(--mut);max-width:46em;font-size:16px;line-height:1.75}
+.shelf{list-style:none;margin:0 auto;padding:0 max(16px,4vw) 40px;max-width:1180px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.book a{display:flex;flex-direction:column;height:100%;min-height:280px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--ink);border-radius:3px 10px 10px 3px;padding:24px 22px 18px 24px;transition:border-color .2s,transform .2s}
+.book a:hover{border-color:var(--acc);border-left-color:var(--acc);transform:translateY(-2px)}
+.book .yr{font-size:13px;letter-spacing:.12em;color:var(--mut);font-variant-numeric:tabular-nums}
+.book h2{margin:12px 0 0;font-size:clamp(23px,2.3vw,28px);line-height:1.25}
+.book .en{margin:8px 0 0;font-size:16px;line-height:1.35;color:var(--mut)}
+.book .au{margin-top:auto;padding-top:22px;font-size:14px;color:var(--mut)}
+.book .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;font-size:12.5px;color:var(--mut)}
+.book .meta span{border:1px solid var(--rule);border-radius:999px;padding:1px 9px}
+.book .meta .gp{color:var(--warnb);border-color:var(--warnb)}
+.book .cont{display:block;margin-top:14px;padding-top:12px;border-top:1px solid var(--rule);font-size:14px;color:var(--acc)}
+.empty{color:var(--mut);padding:0 max(16px,4vw);max-width:1180px;margin:0 auto}
+footer{max-width:1180px;margin:0 auto;padding:28px max(16px,4vw) 56px;color:var(--mut);font-size:14px;line-height:1.75;border-top:1px solid var(--rule)}
+footer p{margin:0 0 8px;max-width:60em}
+@media(prefers-reduced-motion:reduce){.book a{transition:none}.book a:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="top"><button class="tg" id="b-th" type="button"></button><span class="seg" aria-label="字形"><button id="b-s" aria-pressed="true">简</button><button id="b-t" aria-pressed="false">繁</button></span></div>
+<header>
+  <h1 class="zhf" id="h1"></h1>
+  <p class="zhf" id="lede"></p>
+</header>
+<ul class="shelf" id="shelf"></ul>
+<p class="empty zhf" id="empty" hidden></p>
+<footer class="zhf" id="foot"></footer>
+<script>
+{
+const UI={
+ s:{h1:'马克思主义文库<br><span>中英段落对照</span>',lede:'把马克思主义文库（marxists.org）上同一部著作的中文版与英文版，逐段左右对照。所有文字由程序从文库原始网页逐字抽出，不增删、不改写；段落对齐经逐组人工核对。',
+    light:'☀ 浅色',dark:'☾ 深色',thlbl:'切换浅色／深色',secs:n=>`${n} 节`,rows:n=>`${n} 组对照`,gaps:n=>`${n} 处来源缺漏`,cont:'继续阅读：',start:'开始阅读',empty:'目前没有已发布的作品。',fail:'书目载入失败，请重新整理页面。',
+    foot:'<p>英文文本录自 Marxists Internet Archive（CC BY-SA）；中文译文录自中文马克思主义文库，各篇来源与版本见每部作品页尾。中文译文可能仍受著作权保护，本站仅供个人阅读。</p><p>简转繁使用 OpenCC s2tw，只换字形、不改用词。</p>'},
+ t:{h1:'馬克思主義文庫<br><span>中英段落對照</span>',lede:'把馬克思主義文庫（marxists.org）上同一部著作的中文版與英文版，逐段左右對照。所有文字由程式從文庫原始網頁逐字抽出，不增刪、不改寫；段落對齊經逐組人工核對。',
+    light:'☀ 淺色',dark:'☾ 深色',thlbl:'切換淺色／深色',secs:n=>`${n} 節`,rows:n=>`${n} 組對照`,gaps:n=>`${n} 處來源缺漏`,cont:'繼續閱讀：',start:'開始閱讀',empty:'目前沒有已發布的作品。',fail:'書目載入失敗，請重新整理頁面。',
+    foot:'<p>英文文本錄自 Marxists Internet Archive（CC BY-SA）；中文譯文錄自中文馬克思主義文庫，各篇來源與版本見每部作品頁尾。中文譯文可能仍受著作權保護，本站僅供個人閱讀。</p><p>簡轉繁使用 OpenCC s2tw，只換字形、不改用詞。</p>'}};
+const $=id=>document.getElementById(id);
+const darkMQ=matchMedia('(prefers-color-scheme: dark)');
+let st={sc:'s',theme:'auto'};try{Object.assign(st,JSON.parse(localStorage.getItem('mp-prefs')||'{}'))}catch(e){}
+if(!UI[st.sc])st.sc='s';
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const T=o=>st.sc==='t'?(o.t??o.s):o.s;
+let W=null;
+function pos(slug){try{return JSON.parse(localStorage.getItem('mp-pos:'+slug)||'null')}catch(e){return null}}
+function render(){
+  const l=UI[st.sc];
+  const dk=st.theme==='dark'||(st.theme!=='light'&&darkMQ.matches);
+  if(st.theme==='light'||st.theme==='dark')document.documentElement.dataset.theme=st.theme;else delete document.documentElement.dataset.theme;
+  $('b-th').textContent=dk?l.dark:l.light;$('b-th').title=l.thlbl;$('b-th').setAttribute('aria-label',l.thlbl);
+  document.documentElement.lang=st.sc==='t'?'zh-Hant':'zh-Hans';document.body.classList.toggle('trad',st.sc==='t');
+  $('b-s').setAttribute('aria-pressed',st.sc==='s');$('b-t').setAttribute('aria-pressed',st.sc==='t');
+  $('h1').innerHTML=l.h1;$('lede').textContent=l.lede;$('foot').innerHTML=l.foot;
+  document.title=$('h1').textContent.replace(/\s+/g,' · ');
+  if(!W)return;
+  $('empty').hidden=W.length>0;$('empty').textContent=l.empty;
+  $('shelf').innerHTML=W.map(w=>{
+    const p=pos(w.slug);
+    const href=`read.html?w=${encodeURIComponent(w.slug)}${p?'#'+encodeURIComponent(p.k)+(p.r?'-'+p.r:''):''}`;
+    return `<li class="book"><a href="${href}"><span class="yr enf">${w.year||''}</span><h2 class="zhf">${esc(T(w.title))}</h2><p class="en enf">${esc(w.title.en)}</p>`
+     +`<span class="au zhf">${esc(T(w.authors))}<span class="enf"> · ${esc(w.authors.en)}</span></span>`
+     +`<span class="meta"><span>${l.secs(w.sections)}</span><span>${l.rows(w.rows)}</span>${w.gaps?`<span class="gp">⚠ ${l.gaps(w.gaps)}</span>`:''}</span>`
+     +`<span class="cont">${p?l.cont+esc(st.sc==='t'?(p.ztt||p.zt):p.zt)+' →':l.start+' →'}</span></a></li>`}).join('');
+}
+$('b-s').addEventListener('click',()=>{st.sc='s';try{const o=JSON.parse(localStorage.getItem('mp-prefs')||'{}');o.sc='s';localStorage.setItem('mp-prefs',JSON.stringify(o))}catch(e){}render()});
+$('b-t').addEventListener('click',()=>{st.sc='t';try{const o=JSON.parse(localStorage.getItem('mp-prefs')||'{}');o.sc='t';localStorage.setItem('mp-prefs',JSON.stringify(o))}catch(e){}render()});
+const setPref=(k,v)=>{st[k]=v;try{const o=JSON.parse(localStorage.getItem('mp-prefs')||'{}');o[k]=v;localStorage.setItem('mp-prefs',JSON.stringify(o))}catch(e){}render()};
+$('b-th').addEventListener('click',()=>setPref('theme',(st.theme==='dark'||(st.theme!=='light'&&darkMQ.matches))?'light':'dark'));
+darkMQ.addEventListener('change',render);
+addEventListener('pageshow',render);
+render();
+fetch('works.json',{cache:'no-cache'}).then(r=>r.json()).then(w=>{W=w;render()}).catch(()=>{$('empty').hidden=false;$('empty').textContent=UI[st.sc].fail});
+}
+</script>
+</body>
+</html>
