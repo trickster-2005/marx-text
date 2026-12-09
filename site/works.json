@@ -170,6 +170,23 @@
   "gaps": 0
  },
  {
+  "slug": "capital-v3",
+  "title": {
+   "s": "资本论 第三卷",
+   "t": "資本論 第三卷",
+   "en": "Capital, Volume Three"
+  },
+  "authors": {
+   "s": "马克思",
+   "t": "馬克思",
+   "en": "Karl Marx"
+  },
+  "year": 1894,
+  "sections": 3,
+  "rows": 163,
+  "gaps": 0
+ },
+ {
   "slug": "reform-or-revolution",
   "title": {
    "s": "社会改良还是革命？",

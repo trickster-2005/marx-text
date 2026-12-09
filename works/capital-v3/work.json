@@ -1,0 +1,149 @@
+{
+  "slug": "capital-v3",
+  "status": "published",
+  "adapter": "capital_v2",
+  "title": {
+    "zh": "资本论 第三卷",
+    "en": "Capital, Volume Three"
+  },
+  "authors": {
+    "zh": "马克思",
+    "en": "Karl Marx"
+  },
+  "year": 1894,
+  "retrieved": "2026-12-09",
+  "sources": {
+    "zh": {
+      "label": "《马克思恩格斯全集》第二十五卷（中文马克思主义文库）",
+      "url": "https://www.marxists.org/chinese/marx/capital/marxist.org-chinese-marx-capital-vol3-01.htm",
+      "encoding": "gb18030",
+      "files": {
+        "zh_index.htm": "https://www.marxists.org/chinese/marx/capital/marxist.org-chinese-marx-capital-vol3-01.htm",
+        "zh_014.htm": "https://www.marxists.org/chinese/marx-engels/25/014.htm",
+        "zh_015.htm": "https://www.marxists.org/chinese/marx-engels/25/015.htm",
+        "zh_016.htm": "https://www.marxists.org/chinese/marx-engels/25/016.htm"
+      }
+    },
+    "en": {
+      "label": "Marxists Internet Archive: Institute of Marxism-Leninism, USSR, 1959; International Publishers, NY (as stated on index.htm)",
+      "url": "https://www.marxists.org/archive/marx/works/1894-c3/index.htm",
+      "encoding": "(by page)",
+      "files": {
+        "en_index.htm": "https://www.marxists.org/archive/marx/works/1894-c3/index.htm",
+        "en_ch13.htm": "https://www.marxists.org/archive/marx/works/1894-c3/ch13.htm",
+        "en_ch14.htm": "https://www.marxists.org/archive/marx/works/1894-c3/ch14.htm",
+        "en_ch15.htm": "https://www.marxists.org/archive/marx/works/1894-c3/ch15.htm"
+      }
+    }
+  },
+  "sections": [
+    {
+      "key": "ch13",
+      "zh": "zh_014.htm",
+      "en": [
+        "en_ch13.htm"
+      ],
+      "zh_title": "第十三章　规律本身",
+      "en_title": "Chapter 13. The Law As Such",
+      "part": "p3"
+    },
+    {
+      "key": "ch14",
+      "zh": "zh_015.htm",
+      "en": [
+        "en_ch14.htm"
+      ],
+      "zh_title": "第十四章　起反作用的各种原因",
+      "en_title": "Chapter 14. Counteracting Influences",
+      "part": "p3"
+    },
+    {
+      "key": "ch15",
+      "zh": "zh_016.htm",
+      "en": [
+        "en_ch15.htm"
+      ],
+      "zh_title": "第十五章　规律的内部矛盾的展开",
+      "en_title": "Chapter 15. Exposition of the Internal Contradictions of the Law",
+      "part": "p3"
+    }
+  ],
+  "parts": [
+    {
+      "key": "p3",
+      "zh": "第三篇　利润率趋向下降的规律",
+      "en": "Part III: The Law of the Tendency of the Rate of Profit to Fall"
+    }
+  ],
+  "anchors": {
+    "ch13": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3
+        ]
+      ],
+      [
+        [
+          20
+        ],
+        [
+          16
+        ]
+      ],
+      [
+        [
+          21
+        ],
+        [
+          17,
+          18
+        ]
+      ],
+      [
+        [
+          22
+        ],
+        [
+          19
+        ]
+      ]
+    ]
+  },
+  "anchor_notes": {
+    "ch13": "利潤率的五個算例中文一行一個（中 3–7），英文一段（英 3）；Ⅰ、Ⅱ兩個公式中文是表格（中 21），英文兩行（英 17–18）。"
+  },
+  "remarks": {
+    "ch13": "《资本论》第三卷目前只收第三篇“利润率趋向下降的规律”（第十三至十五章），其余各篇尚未加入。中文据《马克思恩格斯全集》第二十五卷，英文据苏联马克思列宁主义研究院 1959 年版（International Publishers），两者都依恩格斯 1894 年编辑出版的版本，章节编号相同。恩格斯的说明（｛…｝与［注：……——弗·恩·］），中文排在正文里，英文多为页末注。中文的［n］是《全集》编者注（网页上是不带链接的数字，本站做成可点开的注号，文字不变）。"
+  }
+}

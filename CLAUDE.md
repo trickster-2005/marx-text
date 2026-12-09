@@ -27,6 +27,7 @@ pipeline/
   adapters/<adapter>_build.py   每篇的頁面結構不同，抽取分節寫在 adapter；寫出 provenance 供驗證
   adapters/<adapter>_verify.py  （可省略）該篇專用的逐字驗證；沒有時 run.py 用通用的 verify.py
   adapters/paged_build.py       通用 adapter：每節＝一或多個中文頁＋零或多個英文頁（社會主義從空想到科學）
+  adapters/capital_v2_build.py  資本論第二卷、第三卷：中文正文「[n]」做成註號、公式圖片、照瀏覽器規則清理標記與實體
   adapters/capital_v1_build.py  資本論第一卷：front（題獻、序和跋，中文一頁切成多節）＋build_chapters（中英章號對應見 chapter_map）
   verify.py              通用逐字驗證：依 sections.json 的 provenance，逐檔按順序比對並列出未收錄文字
   align.py               段落對齊（長度比例 + 年份錨點的動態規劃；人工錨點之間分段對齊；meta 段兩側都不配對）
@@ -94,6 +95,7 @@ python -m http.server -d site 8000                    # 本機預覽 http://loca
 - **共產主義原理**（`principles-of-communism`）：1 節、102 組，全部人工對齊（題號＋答案結句）；第 9、22、23 問中英本來不同（英文印 1847 年六月草案的答案），已說明。`reports/principles-of-communism.md`。
 - **資本論 第一卷**（`capital-v1`）：全書收齊（分篇加入）：題獻、序和跋 8 節＋正文二十五章（中文第四章＝英文第 4–6 章，第二十四章＝英文第 26–32 章）、1969 組；中文第十至十六、二十一至二十五章網頁沒有註釋，第二十三章缺多個統計表（已標示）；中文 [n] 馬克思原註與【n】編者註分組顯示；英文是 1887 年英譯本。`reports/capital-v1.md`。
 - **資本論 第二卷**（`capital-v2`）：兩篇序言＋二十一章、1910 組；中文《全集》第 24 卷、英文 Lasker 譯本（都依 1893 年第二版）；公式圖片照樣顯示（`assets`）；中文正文的「[n]」做成可點開的編者註註號。`reports/capital-v2.md`。
+- **資本論 第三卷**（`capital-v3`，目前只有第三篇）：第十三至十五章、163 組，逐組核對；中文《全集》第 25 卷、英文 1959 年蘇聯版，都依恩格斯 1894 年版；沿用 `capital_v2_build.py`。`reports/capital-v3.md`。
 - **前端**：書架首頁 `site/index.html`＋共用閱讀頁 `site/read.html`（一節一檔延遲載入、可拖拉中線、字級、
   記住閱讀位置、上一章／下一章、來源缺漏提示、日文切換預留）。2026-11-26 改為素雅配色（紙白／墨黑＋石板藍）、
   加淺色／深色切換（預設跟隨系統，選擇存在 localStorage `mp-prefs.theme`）、每節「中文原文／英文原文 ↗」按鈕。

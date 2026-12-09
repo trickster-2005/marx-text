@@ -11,7 +11,7 @@ en: MIA pages (iso-8859-1), Lasker translation 1956. ch00 holds both prefaces (a
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 from ctx import CFG, RAW, BUILD, SLUG
-import json, re
+import json, re, html
 from bs4 import BeautifulSoup, Tag
 import extract
 from extract import zh_body_paras, en_page, paragraphs, ZH_TOPNAV, ZH_NOTES_HR
@@ -31,6 +31,11 @@ def as_browser(frag):
     """markup a browser ignores inside a page body, dropped so that it cannot end our wrapper early:
     a </div> with no open <div> (zh_001), and stray <html>/<body> tags left by a table pasted from Word (zh_017)"""
     frag = re.sub(r'</?(?:html|body)\b[^>]*>', '', frag, flags=re.I)
+    # a named entity written without its ";" (vol. 3 zh_014: "&oumlkonomie") is still decoded by browsers (HTML5
+    # legacy entities) but not by lxml; decode it the browser's way, never into markup characters
+    frag = re.sub(r'&[A-Za-z][A-Za-z0-9]*(?![A-Za-z0-9;])|&[A-Za-z][A-Za-z0-9]*(?=[A-Za-z0-9])',
+                  lambda m: (lambda u: m.group(0) if u == m.group(0) or set(u) & set('<>&') else u)(html.unescape(m.group(0))),
+                  frag)
     depth, out, last = 0, [], 0
     for t in re.finditer(r'<(/?)div\b[^>]*>', frag, re.I):
         if t.group(1) and depth == 0:
