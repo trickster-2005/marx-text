@@ -22,8 +22,8 @@ WORKS = [
     ('社会改良还是革命？', 'Reform or Revolution',
      '正文：Militant Publications, London, 1986，页面注明“no copyright”。附录《民兵与军国主义》（节录）：页面注明“Copyright: Random House, 1972 … Printed with the permission of Random House”，即 MIA 经授权刊登，本站转载并未另获授权。',
      'Main text: Militant Publications, London, 1986, marked “no copyright”. Appendix Militia and Militarism (excerpt): marked “Copyright: Random House, 1972 … Printed with the permission of Random House”, i.e. published by MIA with permission; this site has no permission of its own.'),
-    ('其他各篇（关于费尔巴哈的提纲、共产主义原理、雇佣劳动与资本、路易·波拿巴的雾月十八日、工资价格和利润、社会主义从空想到科学的发展、家庭私有制和国家的起源、资本论第一卷、资本论第二卷、资本论第三卷第三篇）',
-     'All other works (Theses on Feuerbach, Principles of Communism, Wage Labour and Capital, The Eighteenth Brumaire, Value, Price and Profit, Socialism: Utopian and Scientific, The Origin of the Family, Capital Volumes One and Two, Part III of Capital Volume Three)',
+    ('其他各篇（关于费尔巴哈的提纲、共产主义原理、雇佣劳动与资本、路易·波拿巴的雾月十八日、工资价格和利润、社会主义从空想到科学的发展、家庭私有制和国家的起源、资本论第一卷、资本论第二卷、资本论第三卷第二、三篇）',
+     'All other works (Theses on Feuerbach, Principles of Communism, Wage Labour and Capital, The Eighteenth Brumaire, Value, Price and Profit, Socialism: Utopian and Scientific, The Origin of the Family, Capital Volumes One and Two, Parts II and III of Capital Volume Three)',
      '来源页面没有注明授权条款。各篇的译本与出版信息见每部作品页尾；授权状态以 MIA 原页面为准。',
      'The source pages state no licence terms. Translation and edition of each are given at the foot of every work; the status is as on the MIA source pages.'),
 ]

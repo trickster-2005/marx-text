@@ -21,7 +21,12 @@
         "zh_index.htm": "https://www.marxists.org/chinese/marx/capital/marxist.org-chinese-marx-capital-vol3-01.htm",
         "zh_014.htm": "https://www.marxists.org/chinese/marx-engels/25/014.htm",
         "zh_015.htm": "https://www.marxists.org/chinese/marx-engels/25/015.htm",
-        "zh_016.htm": "https://www.marxists.org/chinese/marx-engels/25/016.htm"
+        "zh_016.htm": "https://www.marxists.org/chinese/marx-engels/25/016.htm",
+        "zh_009.htm": "https://www.marxists.org/chinese/marx-engels/25/009.htm",
+        "zh_010.htm": "https://www.marxists.org/chinese/marx-engels/25/010.htm",
+        "zh_011.htm": "https://www.marxists.org/chinese/marx-engels/25/011.htm",
+        "zh_012.htm": "https://www.marxists.org/chinese/marx-engels/25/012.htm",
+        "zh_013.htm": "https://www.marxists.org/chinese/marx-engels/25/013.htm"
       }
     },
     "en": {
@@ -32,11 +37,66 @@
         "en_index.htm": "https://www.marxists.org/archive/marx/works/1894-c3/index.htm",
         "en_ch13.htm": "https://www.marxists.org/archive/marx/works/1894-c3/ch13.htm",
         "en_ch14.htm": "https://www.marxists.org/archive/marx/works/1894-c3/ch14.htm",
-        "en_ch15.htm": "https://www.marxists.org/archive/marx/works/1894-c3/ch15.htm"
+        "en_ch15.htm": "https://www.marxists.org/archive/marx/works/1894-c3/ch15.htm",
+        "en_ch08.htm": "https://www.marxists.org/archive/marx/works/1894-c3/ch08.htm",
+        "en_ch09.htm": "https://www.marxists.org/archive/marx/works/1894-c3/ch09.htm",
+        "en_ch10.htm": "https://www.marxists.org/archive/marx/works/1894-c3/ch10.htm",
+        "en_ch11.htm": "https://www.marxists.org/archive/marx/works/1894-c3/ch11.htm",
+        "en_ch12.htm": "https://www.marxists.org/archive/marx/works/1894-c3/ch12.htm"
       }
     }
   },
   "sections": [
+    {
+      "key": "ch08",
+      "zh": "zh_009.htm",
+      "en": [
+        "en_ch08.htm"
+      ],
+      "zh_title": "第八章　不同生产部门的资本的不同构成和由此引起的利润率的差别",
+      "en_title": "Chapter 8. Different Compositions of Capitals in Different Branches of Production and Resulting Differences in Rates of Profit",
+      "part": "p2"
+    },
+    {
+      "key": "ch09",
+      "zh": "zh_010.htm",
+      "en": [
+        "en_ch09.htm"
+      ],
+      "zh_title": "第九章　一般利润率（平均利润率）的形成和商品价值转化为生产价格",
+      "en_title": "Chapter 9. Formation of a General Rate of Profit (Average Rate of Profit) and Transformation of the Values of Commodities into Prices of Production",
+      "part": "p2"
+    },
+    {
+      "key": "ch10",
+      "zh": "zh_011.htm",
+      "en": [
+        "en_ch10.htm"
+      ],
+      "zh_title": "第十章　一般利润率通过竞争而平均化。　市场价格和市场价值。超额利润",
+      "en_title": "Chapter 10. Equalisation of the General Rate of Profit Through Competition. Market-Prices and Market-Values. Surplus-Profit",
+      "part": "p2"
+    },
+    {
+      "key": "ch11",
+      "zh": "zh_012.htm",
+      "en": [
+        "en_ch11.htm"
+      ],
+      "zh_title": "第十一章　工资的一般变动对生产价格的影响",
+      "en_title": "Chapter 11. Effects of General Wage Fluctuations on Prices of Production",
+      "part": "p2"
+    },
+    {
+      "key": "ch12",
+      "zh": "zh_013.htm",
+      "en": [
+        "en_ch12.htm"
+      ],
+      "zh_title": "第十二章　补充说明",
+      "en_title": "Chapter 12. Supplementary Remarks",
+      "part": "p2"
+    },
     {
       "key": "ch13",
       "zh": "zh_014.htm",
@@ -69,6 +129,11 @@
     }
   ],
   "parts": [
+    {
+      "key": "p2",
+      "zh": "第二篇　利润转化为平均利润",
+      "en": "Part II: Conversion of Profit into Average Profit"
+    },
     {
       "key": "p3",
       "zh": "第三篇　利润率趋向下降的规律",
@@ -138,12 +203,159 @@
           19
         ]
       ]
+    ],
+    "ch09": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      [
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          5
+        ],
+        [
+          5
+        ]
+      ],
+      [
+        [
+          6
+        ],
+        [
+          6
+        ]
+      ],
+      [
+        [
+          7
+        ],
+        [
+          7
+        ]
+      ],
+      [
+        [
+          8
+        ],
+        [
+          8
+        ]
+      ],
+      [
+        [
+          9
+        ],
+        [
+          9
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          10
+        ]
+      ],
+      [
+        [
+          11
+        ],
+        [
+          11
+        ]
+      ]
+    ],
+    "ch11": [
+      [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          4
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          5
+        ],
+        [
+          3
+        ]
+      ],
+      [
+        [
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          10
+        ],
+        [
+          5
+        ]
+      ]
     ]
   },
   "anchor_notes": {
-    "ch13": "利潤率的五個算例中文一行一個（中 3–7），英文一段（英 3）；Ⅰ、Ⅱ兩個公式中文是表格（中 21），英文兩行（英 17–18）。"
+    "ch13": "利潤率的五個算例中文一行一個（中 3–7），英文一段（英 3）；Ⅰ、Ⅱ兩個公式中文是表格（中 21），英文兩行（英 17–18）。",
+    "ch09": "第一至三表：中英都是表格、段落一一對應，但表格長度差異使自動對齊錯位，以錨點逐段對齊。",
+    "ch11": "數字例子：中文把開頭的說明分成三段（中 1–3 ↔ 英 1）；「可見，由於工資提高25％：」與三點結論中文各自一段，英文一段（中 6–9 ↔ 英 4）。"
   },
   "remarks": {
-    "ch13": "《资本论》第三卷目前只收第三篇“利润率趋向下降的规律”（第十三至十五章），其余各篇尚未加入。中文据《马克思恩格斯全集》第二十五卷，英文据苏联马克思列宁主义研究院 1959 年版（International Publishers），两者都依恩格斯 1894 年编辑出版的版本，章节编号相同。恩格斯的说明（｛…｝与［注：……——弗·恩·］），中文排在正文里，英文多为页末注。中文的［n］是《全集》编者注（网页上是不带链接的数字，本站做成可点开的注号，文字不变）。"
+    "ch08": "《资本论》第三卷目前收第二篇“利润转化为平均利润”（第八至十二章）和第三篇“利润率趋向下降的规律”（第十三至十五章），其余各篇尚未加入。中文据《马克思恩格斯全集》第二十五卷，英文据苏联马克思列宁主义研究院 1959 年版（International Publishers），两者都依恩格斯 1894 年编辑出版的版本，章节编号相同。恩格斯的说明（｛…｝与［注：……——弗·恩·］），中文排在正文里，英文多为页末注。中文的［n］是《全集》编者注（网页上是不带链接的数字，本站做成可点开的注号，文字不变）。"
   }
 }
