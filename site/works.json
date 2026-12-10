@@ -1,5 +1,22 @@
 [
  {
+  "slug": "manuscripts-1844",
+  "title": {
+   "s": "1844年经济学哲学手稿",
+   "t": "1844年經濟學哲學手稿",
+   "en": "Economic and Philosophic Manuscripts of 1844"
+  },
+  "authors": {
+   "s": "马克思",
+   "t": "馬克思",
+   "en": "Karl Marx"
+  },
+  "year": 1844,
+  "sections": 11,
+  "rows": 572,
+  "gaps": 0
+ },
+ {
   "slug": "theses-on-feuerbach",
   "title": {
    "s": "关于费尔巴哈的提纲",
